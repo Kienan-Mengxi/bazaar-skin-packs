@@ -3,7 +3,7 @@
   "catalog_name": "明日方舟全动态皮肤合集（官方源）",
   "repo": "Kienan-Mengxi/bazaar-skin-packs",
   "release_tag": "skins-v2",
-  "updated_at_utc": "2026-12-08T11:15:06.231147+00:00",
+  "updated_at_utc": "2026-12-08T11:26:14.844313+00:00",
   "packs": [
     {
       "pack_id": "local.arknights.vvana.epoque59.planb",
@@ -137,11 +137,11 @@
       "skin_subtitle": "星移",
       "display_name": "Pepe - Misaligned Sightseer/II（佩佩 - 星移）",
       "series": "明日方舟",
-      "version": "2.7.1",
+      "version": "2.7.2",
       "asset_name": "arknights-pepe_sightseer2.zip",
       "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v2/arknights-pepe_sightseer2.zip",
-      "sha256": "a69fcd73591eb231d3113cc35324bb3b2d9d7273b3bcef58eb4a39e28662a178",
-      "size": 37941467,
+      "sha256": "3fa57cd54495876ad4f3be34d6c7d85e61071617c0e334bbc66c146e90c8f6bb",
+      "size": 37941466,
       "thumb_rel": "thumbs/pepe_sightseer2.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/pepe_sightseer2.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/pepe_sightseer2.jpg",
