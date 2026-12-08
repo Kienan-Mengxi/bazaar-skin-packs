@@ -3,7 +3,7 @@
   "catalog_name": "明日方舟全动态皮肤合集（官方源）",
   "repo": "Kienan-Mengxi/bazaar-skin-packs",
   "release_tag": "skins-v2",
-  "updated_at_utc": "2026-12-08T10:58:45.984518+00:00",
+  "updated_at_utc": "2026-12-08T11:15:06.231147+00:00",
   "packs": [
     {
       "pack_id": "local.arknights.vvana.epoque59.planb",
@@ -187,11 +187,11 @@
       "skin_subtitle": "曙光祝颂",
       "display_name": "Pramanix the Prerita - Ambience Synesthesia/IX（圣聆初雪 - 曙光祝颂）",
       "series": "明日方舟",
-      "version": "2.7.1",
+      "version": "2.7.2",
       "asset_name": "arknights-sbell2_as8.zip",
       "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v2/arknights-sbell2_as8.zip",
-      "sha256": "63ce63c28e6812782668e60221906025fef7420fa2835548043b229e356d49f6",
-      "size": 43024271,
+      "sha256": "60ca6ff6713080fa1111409ae0bb124965a8167696b5d0a71fdbe15207f95d21",
+      "size": 43028682,
       "thumb_rel": "thumbs/sbell2_as8.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/sbell2_as8.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/sbell2_as8.jpg",
