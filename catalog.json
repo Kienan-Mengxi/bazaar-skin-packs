@@ -3,7 +3,7 @@
   "catalog_name": "明日方舟全动态皮肤合集（官方源）",
   "repo": "Kienan-Mengxi/bazaar-skin-packs",
   "release_tag": "skins-v2",
-  "updated_at_utc": "2026-12-08T11:26:14.844313+00:00",
+  "updated_at_utc": "2026-12-16T08:38:13Z",
   "packs": [
     {
       "pack_id": "local.arknights.vvana.epoque59.planb",
@@ -28,7 +28,8 @@
         "PvP演出"
       ],
       "voice_count": 39,
-      "has_pvp_anim": true
+      "has_pvp_anim": true,
+      "thumb_sha256": "1ed4f6b93db0afab657e38201f72c4298910b134f2ca0b087d02bb3174995f6f"
     },
     {
       "pack_id": "local.arknights.talulah.e2.planb",
@@ -53,7 +54,8 @@
         "PvP演出"
       ],
       "voice_count": 39,
-      "has_pvp_anim": true
+      "has_pvp_anim": true,
+      "thumb_sha256": "e121a6c7f30ca6867ff40da1245617db2880a3778ec6a4d87aeef82096d0ec4b"
     },
     {
       "pack_id": "local.arknights.svash2.sale20.base",
@@ -77,7 +79,8 @@
         "日配语音"
       ],
       "voice_count": 39,
-      "has_pvp_anim": false
+      "has_pvp_anim": false,
+      "thumb_sha256": "47e5a3c48191c4e92e85aacde06afe8ccd93054840ea12e4f7aea575d2c29a2b"
     },
     {
       "pack_id": "local.arknights.phatm2.sightseer4.planb",
@@ -102,7 +105,8 @@
         "PvP演出"
       ],
       "voice_count": 39,
-      "has_pvp_anim": true
+      "has_pvp_anim": true,
+      "thumb_sha256": "f31f5556524031cb1a11c4f1a7d75c98fc7cd80917174d9ac6fd13a79fa9710d"
     },
     {
       "pack_id": "local.arknights.rosmon.sale16.planb",
@@ -127,7 +131,8 @@
         "PvP演出"
       ],
       "voice_count": 39,
-      "has_pvp_anim": true
+      "has_pvp_anim": true,
+      "thumb_sha256": "9efc1c531136081eb571d184a9cd838154e752c4f180b869d09c05151d0711f6"
     },
     {
       "pack_id": "local.arknights.pepe.sightseer2.planb",
@@ -152,7 +157,8 @@
         "PvP演出"
       ],
       "voice_count": 39,
-      "has_pvp_anim": true
+      "has_pvp_anim": true,
+      "thumb_sha256": "eafed1415dabc7f67e80ad491c2e47ba2a1f43a0e0be57cc509fc0e17ac80965"
     },
     {
       "pack_id": "local.arknights.wisdel.sale14.planb",
@@ -177,7 +183,8 @@
         "PvP演出"
       ],
       "voice_count": 39,
-      "has_pvp_anim": true
+      "has_pvp_anim": true,
+      "thumb_sha256": "671d7c773afcacf33fa13f9ec5bd75d749a9a890b10582790aed9b7a2a1da327"
     },
     {
       "pack_id": "local.arknights.sbell2.as8.planb",
@@ -202,7 +209,8 @@
         "PvP演出"
       ],
       "voice_count": 39,
-      "has_pvp_anim": true
+      "has_pvp_anim": true,
+      "thumb_sha256": "0e39e98c73bcb0d976d91fbc398ea935fa16d95caf95e2c0fcd6e0ca83c589bd"
     },
     {
       "pack_id": "local.arknights.siege2.epoque50.planb",
@@ -227,7 +235,8 @@
         "PvP演出"
       ],
       "voice_count": 39,
-      "has_pvp_anim": true
+      "has_pvp_anim": true,
+      "thumb_sha256": "5088aa1b9f59d40a91d846ee8e3cfb7c8e75e976f342833b60a5d38e1c560f74"
     },
     {
       "pack_id": "local.arknights.blkkgt.witch5.planb",
@@ -252,7 +261,8 @@
         "PvP演出"
       ],
       "voice_count": 39,
-      "has_pvp_anim": true
+      "has_pvp_anim": true,
+      "thumb_sha256": "bdf60c4cfa61c123a12de8b9ac6d0e91efd1c8d49d935c9acbae6ef451d43eba"
     },
     {
       "pack_id": "local.vanessa.ines.boc8.planb",
@@ -277,7 +287,8 @@
         "PvP演出"
       ],
       "voice_count": 39,
-      "has_pvp_anim": true
+      "has_pvp_anim": true,
+      "thumb_sha256": "b7b4ef33a9bf35194a2d804e97281b89e2d18863ea572b01a3ff06275b48212f"
     },
     {
       "pack_id": "local.arknights.svash2.e2.planb",
@@ -302,7 +313,8 @@
         "PvP演出"
       ],
       "voice_count": 39,
-      "has_pvp_anim": true
+      "has_pvp_anim": true,
+      "thumb_sha256": "ba14914cc325aa1ee602541d78d97664feab917b2cec185311d4dcc42a296186"
     },
     {
       "pack_id": "local.arknights.amiya2.sale16.base",
@@ -326,7 +338,8 @@
         "日配语音"
       ],
       "voice_count": 37,
-      "has_pvp_anim": false
+      "has_pvp_anim": false,
+      "thumb_sha256": "e51ca742cfdde74a0505b39bdb74b36581002ff8f9ec1fadae81f3a8cd628d80"
     },
     {
       "pack_id": "local.arknights.amiya3.sale13.planb",
@@ -351,7 +364,8 @@
         "PvP演出"
       ],
       "voice_count": 37,
-      "has_pvp_anim": true
+      "has_pvp_anim": true,
+      "thumb_sha256": "223d52d7863736a3efd7e6ab29996ad0878b2ccab908d4755d024521dbf7694c"
     },
     {
       "pack_id": "local.arknights.angel2.e2.planb",
@@ -376,7 +390,8 @@
         "PvP演出"
       ],
       "voice_count": 39,
-      "has_pvp_anim": true
+      "has_pvp_anim": true,
+      "thumb_sha256": "cbe75f6ba2f79029c6b5473c065295b09af799d42126dfa5b6e5c2044e35297c"
     },
     {
       "pack_id": "local.arknights.kalts2.e2.planb",
@@ -401,7 +416,8 @@
         "PvP演出"
       ],
       "voice_count": 59,
-      "has_pvp_anim": true
+      "has_pvp_anim": true,
+      "thumb_sha256": "859c0cc5e0d4d253ad3caf4efecc5ab9507762e224366379b122f230d31f237a"
     },
     {
       "pack_id": "local.arknights.kalts.sale14.base",
@@ -425,7 +441,8 @@
         "日配语音"
       ],
       "voice_count": 39,
-      "has_pvp_anim": false
+      "has_pvp_anim": false,
+      "thumb_sha256": "4161fdcd09179e95db157a439f276d150a00957afbc935d55f29816c0b97a4a9"
     },
     {
       "pack_id": "local.arknights.mlynar.epoque28.planb",
@@ -450,7 +467,8 @@
         "PvP演出"
       ],
       "voice_count": 39,
-      "has_pvp_anim": true
+      "has_pvp_anim": true,
+      "thumb_sha256": "7f9ee2163b36a85d1382c68fd7a3d0a722d92af7acc16b9804efbb43d622127b"
     },
     {
       "pack_id": "local.arknights.skadi2.e2.planb",
@@ -475,7 +493,8 @@
         "PvP演出"
       ],
       "voice_count": 53,
-      "has_pvp_anim": true
+      "has_pvp_anim": true,
+      "thumb_sha256": "df046b3af201144dbb5398ff4d50485db0169fe9c398839bf989c93c3bcbe750"
     },
     {
       "pack_id": "local.arknights.cello.e2.planb",
@@ -500,7 +519,8 @@
         "PvP演出"
       ],
       "voice_count": 39,
-      "has_pvp_anim": true
+      "has_pvp_anim": true,
+      "thumb_sha256": "22a50ed5641c36f72a8f66365183d30aabaf3f9627fb41aa9d04a5e490aac89c"
     },
     {
       "pack_id": "local.arknights.cetsyr.epoque50.planb",
@@ -525,7 +545,8 @@
         "PvP演出"
       ],
       "voice_count": 39,
-      "has_pvp_anim": true
+      "has_pvp_anim": true,
+      "thumb_sha256": "b9dae06ef2b27771858a8dd98f3cfc9045c79283a57a9d3187c5b834a7eae03d"
     },
     {
       "pack_id": "local.arknights.gdglow.summer12.planb",
@@ -550,7 +571,8 @@
         "PvP演出"
       ],
       "voice_count": 39,
-      "has_pvp_anim": true
+      "has_pvp_anim": true,
+      "thumb_sha256": "b38a5dac254f426c2837dd0c0edbf975f0bc90bceee44a71ade7b49aa58d33b6"
     },
     {
       "pack_id": "local.arknights.aglna2.e2.planb",
@@ -575,7 +597,8 @@
         "PvP演出"
       ],
       "voice_count": 39,
-      "has_pvp_anim": true
+      "has_pvp_anim": true,
+      "thumb_sha256": "3f974503277951323ca9dd0f32679d16bd9a440d712af55efde2be990357bf06"
     },
     {
       "pack_id": "local.arknights.shu.nian11.planb",
@@ -600,7 +623,8 @@
         "PvP演出"
       ],
       "voice_count": 39,
-      "has_pvp_anim": true
+      "has_pvp_anim": true,
+      "thumb_sha256": "5191a86b48f5e12c1caa6925e5d2a336aad093558fa151e2da5d8e4a31afccd8"
     },
     {
       "pack_id": "local.arknights.wang.e2.planb",
@@ -625,7 +649,8 @@
         "PvP演出"
       ],
       "voice_count": 39,
-      "has_pvp_anim": true
+      "has_pvp_anim": true,
+      "thumb_sha256": "f7accb820442fa93c64cf19e89557348b2f0b49cb1893b0d8f9adc1092ec8670"
     }
   ]
 }
