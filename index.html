@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>大巴扎 Mod 在线皮肤库 · Bazaar Skin Packs Catalog</title>
+  <meta name="description" content="大巴扎 Mod 皮肤管理器官方配套免费动态皮肤库：Spine 4.2 全动态立绘、局内 3D 破框动态头像、全套日配语音、5 场景实机锚点标定。" />
+  <style>
+    :root {
+      --bg: #0c0f17;
+      --bg-elev: #141926;
+      --bg-card: #171d2c;
+      --bg-card-hover: #1d2538;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(212, 175, 55, 0.35);
+      --text: #edf2ff;
+      --text-muted: #94a3b8;
+      --accent: #f0b429;
+      --accent-soft: rgba(240, 180, 41, 0.14);
+      --primary: #3b82f6;
+      --green: #22c55e;
+      --green-dark: #16a34a;
+      --purple: #a855f7;
+      --pink: #ec4899;
+      --radius: 14px;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background:
+        radial-gradient(circle at 12% -10%, rgba(168, 85, 247, 0.16), transparent 40%),
+        radial-gradient(circle at 88% 0%, rgba(240, 180, 41, 0.13), transparent 38%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header / Hero */
+    header {
+      padding: 44px 0 28px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+    }
+
+    .pill.gold { background: var(--accent-soft); border-color: var(--border-strong); color: var(--accent); }
+    .pill.purple { background: rgba(168, 85, 247, 0.15); border-color: rgba(168, 85, 247, 0.35); color: #d8b4fe; }
+    .pill.pink { background: rgba(236, 72, 153, 0.15); border-color: rgba(236, 72, 153, 0.35); color: #f9a8d4; }
+
+    h1 {
+      font-size: clamp(26px, 4vw, 38px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+      background: linear-gradient(135deg, #ffffff 30%, #f5d061 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 15px;
+      max-width: 720px;
+      margin: 0 auto 22px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      color: var(--text);
+      transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:hover { transform: translateY(-1px); background: var(--bg-card-hover); border-color: rgba(255,255,255,0.18); }
+    .btn.primary { background: linear-gradient(135deg, #22c55e, #16a34a); border-color: transparent; color: #fff; }
+    .btn.primary:hover { filter: brightness(1.08); }
+    .btn.secondary { background: rgba(59, 130, 246, 0.16); border-color: rgba(59, 130, 246, 0.4); color: #93c5fd; }
+    .btn.secondary:hover { background: rgba(59, 130, 246, 0.25); }
+
+    /* Toolbar */
+    .toolbar-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(12, 15, 23, 0.86);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 0;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .search-box {
+      position: relative;
+      flex: 1 1 260px;
+      min-width: 220px;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 10px 38px 10px 38px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      color: var(--text);
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .search-box input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(240, 180, 41, 0.15);
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      pointer-events: none;
+      font-size: 14px;
+    }
+
+    .search-kbd {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 11px;
+      padding: 2px 6px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .chip {
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      color: var(--text-muted);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .chip:hover { color: var(--text); border-color: rgba(255,255,255,0.2); }
+    .chip.active {
+      background: var(--accent-soft);
+      border-color: var(--border-strong);
+      color: var(--accent);
+    }
+
+    .controls-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-left: auto;
+    }
+
+    select {
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      color: var(--text);
+      font-size: 13px;
+      outline: none;
+      cursor: pointer;
+    }
+
+    /* Status bar */
+    .status-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 18px 0 12px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .tip-banner {
+      margin-top: 16px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: rgba(59, 130, 246, 0.1);
+      border: 1px solid rgba(59, 130, 246, 0.28);
+      font-size: 13px;
+      color: #cbd5e1;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .tip-banner strong { color: #93c5fd; }
+
+    /* Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 18px;
+      padding: 8px 0 44px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow);
+      background: var(--bg-card-hover);
+    }
+
+    .card-thumb-wrap {
+      position: relative;
+      aspect-ratio: 1 / 1;
+      background: #0b0e15;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .card-thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+
+    .card:hover .card-thumb-wrap img { transform: scale(1.04); }
+
+    .card-badges {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      right: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      pointer-events: none;
+    }
+
+    .tag-mini {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      backdrop-filter: blur(8px);
+      background: rgba(12, 15, 23, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #e2e8f0;
+    }
+
+    .tag-mini.pvp { color: #fcd34d; border-color: rgba(252, 211, 77, 0.4); }
+    .tag-mini.e2 { color: #d8b4fe; border-color: rgba(216, 180, 254, 0.4); }
+
+    .card-body {
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+    }
+
+    .card-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .card-sub {
+      font-size: 13px;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .card-meta {
+      margin-top: auto;
+      padding-top: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .size-text {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .card-actions {
+      display: flex;
+      gap: 6px;
+    }
+
+    .btn-sm {
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: background 0.15s ease;
+    }
+
+    .btn-sm:hover { background: rgba(255, 255, 255, 0.12); }
+    .btn-sm.dl { background: rgba(34, 197, 94, 0.16); border-color: rgba(34, 197, 94, 0.35); color: #86efac; }
+    .btn-sm.dl:hover { background: rgba(34, 197, 94, 0.28); }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 56px 20px;
+      color: var(--text-muted);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 8, 14, 0.78);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal {
+      width: 100%;
+      max-width: 680px;
+      background: var(--bg-elev);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+      display: grid;
+      grid-template-columns: 260px 1fr;
+    }
+
+    @media (max-width: 640px) {
+      .modal { grid-template-columns: 1fr; max-height: 90vh; overflow-y: auto; }
+    }
+
+    .modal-media {
+      background: #090c12;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-media img {
+      width: 100%;
+      max-width: 240px;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+    }
+
+    .modal-info {
+      padding: 22px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      position: relative;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .modal-close:hover { background: rgba(255, 255, 255, 0.15); }
+
+    .modal-title { font-size: 22px; font-weight: 800; padding-right: 36px; }
+    .modal-en { font-size: 12px; color: var(--text-muted); word-break: break-word; }
+
+    .modal-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+
+    .meta-table {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 6px 12px;
+      font-size: 13px;
+      background: rgba(0, 0, 0, 0.22);
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+
+    .meta-table dt { color: var(--text-muted); }
+    .meta-table dd { color: var(--text); word-break: break-all; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+
+    .modal-actions {
+      margin-top: auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 4px;
+    }
+
+    .modal-nav {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--text-muted);
+      padding-top: 6px;
+      border-top: 1px solid var(--border);
+    }
+
+    .modal-nav button {
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      cursor: pointer;
+      font-size: 12px;
+    }
+    .modal-nav button:hover { color: var(--text); }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 42px;
+      color: var(--text-muted);
+      font-size: 13px;
+      text-align: center;
+    }
+
+    footer p { margin-bottom: 6px; }
+    footer a { color: #93c5fd; }
+    footer a:hover { text-decoration: underline; }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #1e293b;
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.16);
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 200;
+      box-shadow: var(--shadow);
+    }
+
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="badge-row">
+        <span class="pill purple" id="badge-release">版本加载中…</span>
+        <span class="pill pink" id="badge-count">收录统计中…</span>
+        <span class="pill gold">Spine 4.2 全动态 · 3D 破框头像 · 日配语音</span>
+      </div>
+      <h1>🎨 大巴扎 Mod 在线皮肤库</h1>
+      <p class="subtitle">
+        《The Bazaar》皮肤管理器官方配套免费动态皮肤图鉴 · 支持关键词检索、标签筛选、大图预览与国内加速直链下载
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="https://github.com/Kienan-Mengxi/bazaar-skin-manager-lite/releases/latest" target="_blank" rel="noopener">
+          🚀 下载皮肤管理器（推荐一键安装）
+        </a>
+        <a class="btn secondary" href="https://github.com/Kienan-Mengxi/bazaar-skin-packs" target="_blank" rel="noopener">
+          📦 GitHub 皮肤库仓库
+        </a>
+        <a class="btn" href="https://github.com/Kienan-Mengxi/bazaar-skin-manager-lite/issues" target="_blank" rel="noopener">
+          💬 反馈与皮肤许愿
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div class="toolbar-wrap">
+    <div class="container">
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input id="search-input" type="search" placeholder="搜索干员名、时装名、英文名或文件名…" autocomplete="off" />
+          <span class="search-kbd">/</span>
+        </div>
+
+        <div class="filter-group" id="filter-group">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="costume">✨ 动态时装</button>
+          <button class="chip" data-filter="e2">🌟 精二动态</button>
+          <button class="chip" data-filter="pvp">⚔️ 含 PvP 演出</button>
+        </div>
+
+        <div class="controls-right">
+          <select id="mirror-select" title="下载通道选择">
+            <option value="https://gh-proxy.org/">⚡ 国内加速 (gh-proxy.org)</option>
+            <option value="https://ghfast.top/">⚡ 国内加速 (ghfast.top)</option>
+            <option value="">🌐 GitHub 官方直连</option>
+          </select>
+          <select id="sort-select" title="排序方式">
+            <option value="default">排序：最新优先</option>
+            <option value="size-asc">体积：从小到大</option>
+            <option value="size-desc">体积：从大到小</option>
+            <option value="name">干员名称 A-Z</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <div class="tip-banner">
+      <div>
+        💡 <strong>推荐方式：</strong>打开「大巴扎 Mod 皮肤管理器」顶部 <strong>在线皮肤库</strong> 可免手动批量加速下载；手动下载的 <code>.zip</code> 直接拖入管理器窗口即可导入。
+      </div>
+      <span id="updated-text"></span>
+    </div>
+
+    <div class="status-bar">
+      <span id="result-count">正在读取 catalog.json …</span>
+      <span>点击卡片查看高清大图与 SHA-256 校验值</span>
+    </div>
+
+    <section class="grid" id="skin-grid"></section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>
+        本页面收录的所有皮肤包均为<strong>完全免费、非商业性质</strong>的社区爱好者自制 Mod，仅供个人学习与娱乐交流。
+      </p>
+      <p>
+        原始美术立绘、骨骼与语音版权归属原权利方所有；《The Bazaar》游戏本体版权归属官方所有。
+        如有侵权或皮肤异常反馈，请前往
+        <a href="https://github.com/Kienan-Mengxi/bazaar-skin-manager-lite/issues" target="_blank" rel="noopener">主仓库 Issues</a>。
+      </p>
+    </div>
+  </footer>
+
+  <!-- Detail Modal -->
+  <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal">
+      <div class="modal-media">
+        <img id="modal-img" src="" alt="" />
+      </div>
+      <div class="modal-info">
+        <button class="modal-close" id="modal-close" aria-label="关闭">✕</button>
+        <div>
+          <div class="modal-title" id="modal-title"></div>
+          <div class="modal-en" id="modal-en"></div>
+        </div>
+        <div class="modal-tags" id="modal-tags"></div>
+        <dl class="meta-table">
+          <dt>文件名</dt><dd id="modal-asset"></dd>
+          <dt>文件体积</dt><dd id="modal-size"></dd>
+          <dt>日配语音</dt><dd id="modal-voice"></dd>
+          <dt>SHA-256</dt><dd id="modal-sha"></dd>
+        </dl>
+        <div class="modal-actions">
+          <a class="btn primary" id="modal-dl" href="#" target="_blank" rel="noopener">⬇ 立即下载 .zip</a>
+          <button class="btn secondary" id="modal-copy-url">📋 复制下载链接</button>
+          <button class="btn" id="modal-copy-sha">🔑 复制 SHA-256</button>
+        </div>
+        <div class="modal-nav">
+          <button id="modal-prev">← 上一款</button>
+          <span id="modal-index"></span>
+          <button id="modal-next">下一款 →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const state = {
+      packs: [],
+      filtered: [],
+      filter: "all",
+      query: "",
+      sort: "default",
+      mirror: "https://gh-proxy.org/",
+      modalIdx: -1,
+    };
+
+    const els = {
+      grid: document.getElementById("skin-grid"),
+      search: document.getElementById("search-input"),
+      filterGroup: document.getElementById("filter-group"),
+      mirrorSelect: document.getElementById("mirror-select"),
+      sortSelect: document.getElementById("sort-select"),
+      resultCount: document.getElementById("result-count"),
+      badgeRelease: document.getElementById("badge-release"),
+      badgeCount: document.getElementById("badge-count"),
+      updatedText: document.getElementById("updated-text"),
+      backdrop: document.getElementById("modal-backdrop"),
+      modalClose: document.getElementById("modal-close"),
+      modalImg: document.getElementById("modal-img"),
+      modalTitle: document.getElementById("modal-title"),
+      modalEn: document.getElementById("modal-en"),
+      modalTags: document.getElementById("modal-tags"),
+      modalAsset: document.getElementById("modal-asset"),
+      modalSize: document.getElementById("modal-size"),
+      modalVoice: document.getElementById("modal-voice"),
+      modalSha: document.getElementById("modal-sha"),
+      modalDl: document.getElementById("modal-dl"),
+      modalCopyUrl: document.getElementById("modal-copy-url"),
+      modalCopySha: document.getElementById("modal-copy-sha"),
+      modalPrev: document.getElementById("modal-prev"),
+      modalNext: document.getElementById("modal-next"),
+      modalIndex: document.getElementById("modal-index"),
+      toast: document.getElementById("toast"),
+    };
+
+    function formatMB(bytes) {
+      return (Number(bytes || 0) / 1048576).toFixed(1) + " MB";
+    }
+
+    function resolveDownloadUrl(rawUrl) {
+      if (!rawUrl) return "#";
+      return state.mirror ? state.mirror + rawUrl : rawUrl;
+    }
+
+    function isE2(pack) {
+      return String(pack.skin_subtitle || "").includes("精二");
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      els.toast.textContent = msg;
+      els.toast.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => els.toast.classList.remove("show"), 2000);
+    }
+
+    async function copyText(text, okMsg) {
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast(okMsg);
+      } catch {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        ta.remove();
+        showToast(okMsg);
+      }
+    }
+
+    function applyFilterAndSort() {
+      const q = state.query.trim().toLowerCase();
+      let list = state.packs.filter((p) => {
+        if (state.filter === "e2" && !isE2(p)) return false;
+        if (state.filter === "costume" && isE2(p)) return false;
+        if (state.filter === "pvp" && !p.has_pvp_anim) return false;
+        if (!q) return true;
+        const hay = [p.name, p.operator, p.skin_subtitle, p.display_name, p.slug, p.asset_name]
+          .join(" ")
+          .toLowerCase();
+        return hay.includes(q);
+      });
+
+      if (state.sort === "size-asc") {
+        list = [...list].sort((a, b) => (a.size || 0) - (b.size || 0));
+      } else if (state.sort === "size-desc") {
+        list = [...list].sort((a, b) => (b.size || 0) - (a.size || 0));
+      } else if (state.sort === "name") {
+        list = [...list].sort((a, b) => String(a.operator || "").localeCompare(String(b.operator || ""), "zh-CN"));
+      }
+
+      state.filtered = list;
+      renderGrid();
+    }
+
+    function renderGrid() {
+      els.resultCount.textContent = `显示 ${state.filtered.length} / ${state.packs.length} 套皮肤`;
+      els.grid.innerHTML = "";
+
+      if (state.filtered.length === 0) {
+        const empty = document.createElement("div");
+        empty.className = "empty-state";
+        empty.textContent = "没有找到匹配的皮肤，试试清空搜索词或切换筛选标签。";
+        els.grid.appendChild(empty);
+        return;
+      }
+
+      const frag = document.createDocumentFragment();
+      state.filtered.forEach((pack, idx) => {
+        const card = document.createElement("article");
+        card.className = "card";
+
+        const thumbWrap = document.createElement("div");
+        thumbWrap.className = "card-thumb-wrap";
+        thumbWrap.addEventListener("click", () => openModal(idx));
+
+        const img = document.createElement("img");
+        img.src = pack.thumb_rel || pack.thumb_url || "";
+        img.alt = pack.name || "";
+        img.loading = "lazy";
+        thumbWrap.appendChild(img);
+
+        const badges = document.createElement("div");
+        badges.className = "card-badges";
+        const leftBadge = document.createElement("span");
+        leftBadge.className = "tag-mini " + (isE2(pack) ? "e2" : "");
+        leftBadge.textContent = isE2(pack) ? "精二动态" : "动态时装";
+        badges.appendChild(leftBadge);
+
+        if (pack.has_pvp_anim) {
+          const pvpBadge = document.createElement("span");
+          pvpBadge.className = "tag-mini pvp";
+          pvpBadge.textContent = "⚔️ PvP";
+          badges.appendChild(pvpBadge);
+        }
+        thumbWrap.appendChild(badges);
+
+        const body = document.createElement("div");
+        body.className = "card-body";
+
+        const title = document.createElement("div");
+        title.className = "card-title";
+        title.textContent = pack.operator || pack.name || "";
+
+        const sub = document.createElement("div");
+        sub.className = "card-sub";
+        sub.textContent = pack.skin_subtitle || "";
+
+        const meta = document.createElement("div");
+        meta.className = "card-meta";
+
+        const size = document.createElement("span");
+        size.className = "size-text";
+        size.textContent = formatMB(pack.size);
+
+        const actions = document.createElement("div");
+        actions.className = "card-actions";
+
+        const copyBtn = document.createElement("button");
+        copyBtn.className = "btn-sm";
+        copyBtn.title = "复制下载链接";
+        copyBtn.textContent = "📋";
+        copyBtn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          copyText(resolveDownloadUrl(pack.download_url), `已复制「${pack.name}」下载链接`);
+        });
+
+        const dlLink = document.createElement("a");
+        dlLink.className = "btn-sm dl";
+        dlLink.href = resolveDownloadUrl(pack.download_url);
+        dlLink.target = "_blank";
+        dlLink.rel = "noopener";
+        dlLink.textContent = "⬇ 下载";
+
+        actions.append(copyBtn, dlLink);
+        meta.append(size, actions);
+        body.append(title, sub, meta);
+        card.append(thumbWrap, body);
+        frag.appendChild(card);
+      });
+
+      els.grid.appendChild(frag);
+    }
+
+    function openModal(idx) {
+      if (idx < 0 || idx >= state.filtered.length) return;
+      state.modalIdx = idx;
+      const p = state.filtered[idx];
+      els.modalImg.src = p.thumb_rel || p.thumb_url || "";
+      els.modalImg.alt = p.name || "";
+      els.modalTitle.textContent = p.name || "";
+      els.modalEn.textContent = p.display_name || "";
+      els.modalAsset.textContent = p.asset_name || "";
+      els.modalSize.textContent = formatMB(p.size);
+      els.modalVoice.textContent = `${p.voice_count || 0} 条`;
+      els.modalSha.textContent = p.sha256 || "-";
+      els.modalDl.href = resolveDownloadUrl(p.download_url);
+      els.modalIndex.textContent = `${idx + 1} / ${state.filtered.length}`;
+
+      els.modalTags.innerHTML = "";
+      (p.tags || []).forEach((t) => {
+        const span = document.createElement("span");
+        span.className = "pill";
+        span.textContent = t;
+        els.modalTags.appendChild(span);
+      });
+
+      els.backdrop.classList.add("open");
+      els.backdrop.setAttribute("aria-hidden", "false");
+    }
+
+    function closeModal() {
+      els.backdrop.classList.remove("open");
+      els.backdrop.setAttribute("aria-hidden", "true");
+      state.modalIdx = -1;
+    }
+
+    els.search.addEventListener("input", (e) => {
+      state.query = e.target.value;
+      applyFilterAndSort();
+    });
+
+    els.filterGroup.addEventListener("click", (e) => {
+      const btn = e.target.closest(".chip");
+      if (!btn) return;
+      els.filterGroup.querySelectorAll(".chip").forEach((c) => c.classList.remove("active"));
+      btn.classList.add("active");
+      state.filter = btn.dataset.filter;
+      applyFilterAndSort();
+    });
+
+    els.mirrorSelect.addEventListener("change", (e) => {
+      state.mirror = e.target.value;
+      renderGrid();
+      if (state.modalIdx >= 0) openModal(state.modalIdx);
+      showToast(state.mirror ? "已切换为国内加速下载通道" : "已切换为 GitHub 官方直连");
+    });
+
+    els.sortSelect.addEventListener("change", (e) => {
+      state.sort = e.target.value;
+      applyFilterAndSort();
+    });
+
+    els.modalClose.addEventListener("click", closeModal);
+    els.backdrop.addEventListener("click", (e) => {
+      if (e.target === els.backdrop) closeModal();
+    });
+
+    els.modalCopyUrl.addEventListener("click", () => {
+      const p = state.filtered[state.modalIdx];
+      if (p) copyText(resolveDownloadUrl(p.download_url), "已复制当前通道下载链接");
+    });
+
+    els.modalCopySha.addEventListener("click", () => {
+      const p = state.filtered[state.modalIdx];
+      if (p && p.sha256) copyText(p.sha256, "已复制 SHA-256 校验值");
+    });
+
+    els.modalPrev.addEventListener("click", () => {
+      if (state.modalIdx > 0) openModal(state.modalIdx - 1);
+      else openModal(state.filtered.length - 1);
+    });
+
+    els.modalNext.addEventListener("click", () => {
+      if (state.modalIdx < state.filtered.length - 1) openModal(state.modalIdx + 1);
+      else openModal(0);
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "/" && document.activeElement !== els.search && state.modalIdx < 0) {
+        e.preventDefault();
+        els.search.focus();
+      } else if (e.key === "Escape" && state.modalIdx >= 0) {
+        closeModal();
+      } else if (e.key === "ArrowLeft" && state.modalIdx >= 0) {
+        els.modalPrev.click();
+      } else if (e.key === "ArrowRight" && state.modalIdx >= 0) {
+        els.modalNext.click();
+      }
+    });
+
+    async function init() {
+      try {
+        const res = await fetch("./catalog.json", { cache: "no-cache" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        state.packs = Array.isArray(data.packs) ? data.packs : [];
+        els.badgeRelease.textContent = `当前版本 · ${data.release_tag || "latest"}`;
+        els.badgeCount.textContent = `收录皮肤 · ${state.packs.length} 套`;
+        const dateStr = String(data.updated_at_utc || "").slice(0, 10);
+        if (dateStr) els.updatedText.textContent = `目录更新于 ${dateStr}`;
+        applyFilterAndSort();
+      } catch (err) {
+        els.resultCount.textContent = "加载 catalog.json 失败";
+        els.grid.innerHTML = `<div class="empty-state">无法加载皮肤目录（${err.message}），请刷新重试或前往 GitHub 仓库查看。</div>`;
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
