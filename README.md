@@ -18,6 +18,9 @@
     <img src="https://img.shields.io/github/downloads/Kienan-Mengxi/bazaar-skin-packs/total?style=flat-square&color=2ea44f&label=%E7%B4%AF%E8%AE%A1%E4%B8%8B%E8%BD%BD" alt="Downloads" />
   </a>
   <img src="https://img.shields.io/badge/Spine-4.2_%E5%85%A8%E5%8A%A8%E6%80%81-f0883e?style=flat-square" alt="Spine 4.2 全动态" />
+  <a href="#feedback">
+    <img src="https://img.shields.io/badge/QQ%E4%BA%A4%E6%B5%81%E7%BE%A4-1139572470-12B7F5?style=flat-square&logo=tencentqq&logoColor=white" alt="QQ 交流群 1139572470" />
+  </a>
 </p>
 
 <p>
@@ -498,10 +501,24 @@
 ---
 
 <a id="feedback"></a>
-## 💬 问题反馈与皮肤许愿
+## 💬 问题反馈、交流群与皮肤许愿
 
-- 本仓库仅用于托管在线皮肤目录与 Release 资源，**反馈与许愿统一在主仓库处理**：前往 **[bazaar-skin-manager-lite Issues](https://github.com/Kienan-Mengxi/bazaar-skin-manager-lite/issues)** 提交。
-- 若遇到某款皮肤的锚点偏移、语音缺失、PvP 动画异常，欢迎附上皮肤名称与截图（或管理器顶部「导出诊断」生成的诊断包）以便快速修复。
+<table>
+  <tr>
+    <td align="center" width="210">
+      <img src="assets/qq-group-qr.png" width="180" alt="大巴扎 Mod 皮肤管理器 QQ 交流群二维码（1139572470）" />
+    </td>
+    <td>
+      <b>📌 软件官方 QQ 交流群：<code>1139572470</code></b><br /><br />
+      <ul>
+        <li>🛠️ <b>使用答疑与问题解决</b>：皮肤安装、锚点偏移、语音或游戏更新问题实时咨询</li>
+        <li>🎨 <b>皮肤许愿与上新动态</b>：欢迎进群许愿想看的干员时装并第一时间获取上新通知</li>
+        <li>🐛 <b>GitHub Issues 入口</b>：本仓库仅托管在线目录与 Release 资源，如需提交截图或「导出诊断」压缩包，请前往 <a href="https://github.com/Kienan-Mengxi/bazaar-skin-manager-lite/issues">主仓库 Issues</a></li>
+      </ul>
+      <sub>使用手机 QQ 扫描左侧二维码，或直接搜索群号 <b>1139572470</b> 即可加入</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 

@@ -574,8 +574,11 @@
         <a class="btn secondary" href="https://github.com/Kienan-Mengxi/bazaar-skin-packs" target="_blank" rel="noopener">
           📦 GitHub 皮肤库仓库
         </a>
+        <button class="btn" id="qq-group-btn" type="button">
+          💬 QQ 交流群 (1139572470)
+        </button>
         <a class="btn" href="https://github.com/Kienan-Mengxi/bazaar-skin-manager-lite/issues" target="_blank" rel="noopener">
-          💬 反馈与皮肤许愿
+          🐛 反馈与许愿
         </a>
       </div>
     </div>
@@ -637,7 +640,7 @@
       </p>
       <p>
         原始美术立绘、骨骼与语音版权归属原权利方所有；《The Bazaar》游戏本体版权归属官方所有。
-        如有侵权或皮肤异常反馈，请前往
+        使用咨询与皮肤反馈请加入官方 QQ 群 <a href="#qq" id="footer-qq-link">1139572470（点击扫码）</a> 或前往
         <a href="https://github.com/Kienan-Mengxi/bazaar-skin-manager-lite/issues" target="_blank" rel="noopener">主仓库 Issues</a>。
       </p>
     </div>
@@ -671,6 +674,22 @@
           <button id="modal-prev">← 上一款</button>
           <span id="modal-index"></span>
           <button id="modal-next">下一款 →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- QQ Group Modal -->
+  <div class="modal-backdrop" id="qq-backdrop" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal" style="max-width: 420px; grid-template-columns: 1fr;">
+      <div class="modal-info" style="align-items: center; text-align: center; padding: 28px 24px;">
+        <button class="modal-close" id="qq-close" aria-label="关闭">✕</button>
+        <div class="modal-title" style="padding-right: 0;">💬 官方软件交流 QQ 群</div>
+        <div class="modal-en">使用问题咨询 · 异常排查协助 · 皮肤许愿与上新通知</div>
+        <img src="assets/qq-group-qr.png" alt="QQ 交流群二维码 1139572470" style="width: 210px; height: 214px; border-radius: 12px; border: 1px solid var(--border); background: #fff; padding: 6px; margin: 6px 0;" />
+        <div style="font-size: 15px; font-weight: 700;">群号：<code style="font-size: 16px; color: var(--accent);">1139572470</code></div>
+        <div class="modal-actions" style="justify-content: center; width: 100%; margin-top: 4px;">
+          <button class="btn primary" id="qq-copy-btn" type="button">📋 一键复制群号</button>
         </div>
       </div>
     </div>
@@ -715,6 +734,11 @@
       modalPrev: document.getElementById("modal-prev"),
       modalNext: document.getElementById("modal-next"),
       modalIndex: document.getElementById("modal-index"),
+      qqBtn: document.getElementById("qq-group-btn"),
+      footerQqLink: document.getElementById("footer-qq-link"),
+      qqBackdrop: document.getElementById("qq-backdrop"),
+      qqClose: document.getElementById("qq-close"),
+      qqCopyBtn: document.getElementById("qq-copy-btn"),
       toast: document.getElementById("toast"),
     };
 
@@ -952,7 +976,34 @@
       else openModal(0);
     });
 
+    function openQqModal() {
+      els.qqBackdrop.classList.add("open");
+      els.qqBackdrop.setAttribute("aria-hidden", "false");
+    }
+
+    function closeQqModal() {
+      els.qqBackdrop.classList.remove("open");
+      els.qqBackdrop.setAttribute("aria-hidden", "true");
+    }
+
+    els.qqBtn.addEventListener("click", openQqModal);
+    els.footerQqLink.addEventListener("click", (e) => {
+      e.preventDefault();
+      openQqModal();
+    });
+    els.qqClose.addEventListener("click", closeQqModal);
+    els.qqBackdrop.addEventListener("click", (e) => {
+      if (e.target === els.qqBackdrop) closeQqModal();
+    });
+    els.qqCopyBtn.addEventListener("click", () => {
+      copyText("1139572470", "已复制 QQ 群号：1139572470");
+    });
+
     document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && els.qqBackdrop.classList.contains("open")) {
+        closeQqModal();
+        return;
+      }
       if (e.key === "/" && document.activeElement !== els.search && state.modalIdx < 0) {
         e.preventDefault();
         els.search.focus();

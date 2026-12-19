@@ -14,6 +14,7 @@ from typing import Any
 
 MANAGER_REPO = "Kienan-Mengxi/bazaar-skin-manager-lite"
 PAGES_URL = "https://kienan-mengxi.github.io/bazaar-skin-packs/"
+QQ_GROUP_NUMBER = "1139572470"
 
 
 def _format_mb(size_bytes: int) -> str:
@@ -141,6 +142,7 @@ def generate_readme(repo_root: Path, *, cols: int = 4) -> str:
 
     count_badge = f"https://img.shields.io/badge/{urllib.parse.quote('收录皮肤')}-{total_count}_{urllib.parse.quote('套')}-e85d9e?style=flat-square"
     spine_badge = f"https://img.shields.io/badge/Spine-4.2_{urllib.parse.quote('全动态')}-f0883e?style=flat-square"
+    qq_badge = f"https://img.shields.io/badge/{urllib.parse.quote('QQ交流群')}-{QQ_GROUP_NUMBER}-12B7F5?style=flat-square&logo=tencentqq&logoColor=white"
     btn_manager = f"https://img.shields.io/badge/{urllib.parse.quote('🚀_下载皮肤管理器_(推荐一键安装)')}-2ea44f?style=for-the-badge"
     btn_pages = f"https://img.shields.io/badge/{urllib.parse.quote('🌐_网页版皮肤图鉴_(支持搜索筛选)')}-2f81f7?style=for-the-badge"
     btn_releases = f"https://img.shields.io/badge/{urllib.parse.quote('📦_查看全部_Release_资源')}-6f42c1?style=for-the-badge"
@@ -181,6 +183,9 @@ def generate_readme(repo_root: Path, *, cols: int = 4) -> str:
         f'    <img src="https://img.shields.io/github/downloads/{repo}/total?style=flat-square&color=2ea44f&label={urllib.parse.quote("累计下载")}" alt="Downloads" />',
         "  </a>",
         f'  <img src="{spine_badge}" alt="Spine 4.2 全动态" />',
+        '  <a href="#feedback">',
+        f'    <img src="{qq_badge}" alt="QQ 交流群 {QQ_GROUP_NUMBER}" />',
+        "  </a>",
         "</p>",
         "",
         "<p>",
@@ -257,10 +262,24 @@ def generate_readme(repo_root: Path, *, cols: int = 4) -> str:
     sections.extend(
         [
             '<a id="feedback"></a>',
-            "## 💬 问题反馈与皮肤许愿",
+            "## 💬 问题反馈、交流群与皮肤许愿",
             "",
-            f"- 本仓库仅用于托管在线皮肤目录与 Release 资源，**反馈与许愿统一在主仓库处理**：前往 **[bazaar-skin-manager-lite Issues](https://github.com/{MANAGER_REPO}/issues)** 提交。",
-            "- 若遇到某款皮肤的锚点偏移、语音缺失、PvP 动画异常，欢迎附上皮肤名称与截图（或管理器顶部「导出诊断」生成的诊断包）以便快速修复。",
+            "<table>",
+            "  <tr>",
+            '    <td align="center" width="210">',
+            f'      <img src="assets/qq-group-qr.png" width="180" alt="大巴扎 Mod 皮肤管理器 QQ 交流群二维码（{QQ_GROUP_NUMBER}）" />',
+            "    </td>",
+            "    <td>",
+            f"      <b>📌 软件官方 QQ 交流群：<code>{QQ_GROUP_NUMBER}</code></b><br /><br />",
+            "      <ul>",
+            "        <li>🛠️ <b>使用答疑与问题解决</b>：皮肤安装、锚点偏移、语音或游戏更新问题实时咨询</li>",
+            "        <li>🎨 <b>皮肤许愿与上新动态</b>：欢迎进群许愿想看的干员时装并第一时间获取上新通知</li>",
+            f'        <li>🐛 <b>GitHub Issues 入口</b>：本仓库仅托管在线目录与 Release 资源，如需提交截图或「导出诊断」压缩包，请前往 <a href="https://github.com/{MANAGER_REPO}/issues">主仓库 Issues</a></li>',
+            "      </ul>",
+            f"      <sub>使用手机 QQ 扫描左侧二维码，或直接搜索群号 <b>{QQ_GROUP_NUMBER}</b> 即可加入</sub>",
+            "    </td>",
+            "  </tr>",
+            "</table>",
             "",
             "---",
             "",
