@@ -111,7 +111,7 @@
       </a><br />
       <b>🆕 隐德来希</b><br />
       <sub>耀目之蓝</sub><br />
-      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-etlchi_winter5.zip"><img src="https://img.shields.io/badge/%E2%AC%87_29.6_MB-2ea44f?style=flat-square" alt="下载 隐德来希 · 耀目之蓝" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_19-4c566a?style=flat-square" alt="累计下载 19 次" title="累计下载 19 次" />
+      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-etlchi_winter5.zip"><img src="https://img.shields.io/badge/%E2%AC%87_29.6_MB-2ea44f?style=flat-square" alt="下载 隐德来希 · 耀目之蓝" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_20-4c566a?style=flat-square" alt="累计下载 20 次" title="累计下载 20 次" />
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-shu_nlc1.zip">
@@ -119,7 +119,7 @@
       </a><br />
       <b>🆕 黍</b><br />
       <sub>源远流长</sub><br />
-      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-shu_nlc1.zip"><img src="https://img.shields.io/badge/%E2%AC%87_37.6_MB-2ea44f?style=flat-square" alt="下载 黍 · 源远流长" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_19-4c566a?style=flat-square" alt="累计下载 19 次" title="累计下载 19 次" />
+      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-shu_nlc1.zip"><img src="https://img.shields.io/badge/%E2%AC%87_37.6_MB-2ea44f?style=flat-square" alt="下载 黍 · 源远流长" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_20-4c566a?style=flat-square" alt="累计下载 20 次" title="累计下载 20 次" />
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-chen2_boc6.zip">
