@@ -6,9 +6,12 @@ from __future__ import annotations
 import argparse
 import html
 import json
+import os
 import subprocess
 import sys
 import urllib.parse
+import urllib.request
+from collections import defaultdict
 from pathlib import Path
 from typing import Any
 
@@ -26,6 +29,40 @@ def _badge_url(label: str, color: str, style: str = "flat-square") -> str:
     escaped = label.replace("-", "--").replace("_", "__").replace(" ", "_")
     encoded = urllib.parse.quote(escaped, safe="")
     return f"https://img.shields.io/badge/{encoded}-{color}?style={style}"
+
+
+def _fetch_asset_downloads(repo: str) -> dict[str, int]:
+    """Fetch cumulative download counts per asset across all GitHub Releases."""
+    counts: dict[str, int] = defaultdict(int)
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "User-Agent": "bazaar-skin-packs-readme-generator",
+    }
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+
+    page = 1
+    while True:
+        url = f"https://api.github.com/repos/{repo}/releases?per_page=100&page={page}"
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                releases = json.loads(resp.read().decode("utf-8"))
+        except Exception as exc:
+            print(f"[warn] Failed to fetch GitHub release download counts: {exc}", file=sys.stderr)
+            break
+        if not isinstance(releases, list) or not releases:
+            break
+        for rel in releases:
+            for asset in rel.get("assets") or []:
+                name = str(asset.get("name") or "").strip()
+                if name:
+                    counts[name] += int(asset.get("download_count") or 0)
+        if len(releases) < 100:
+            break
+        page += 1
+    return dict(counts)
 
 
 def _detect_new_slugs(repo_root: Path, catalog: dict[str, Any]) -> set[str]:
@@ -78,7 +115,13 @@ def _detect_new_slugs(repo_root: Path, catalog: dict[str, Any]) -> set[str]:
     return set()
 
 
-def _render_card(pack: dict[str, Any], *, is_new: bool, col_width: int) -> str:
+def _render_card(
+    pack: dict[str, Any],
+    *,
+    is_new: bool,
+    col_width: int,
+    download_count: int | None = None,
+) -> str:
     operator = html.escape(str(pack.get("operator") or pack.get("name") or ""))
     subtitle = html.escape(str(pack.get("skin_subtitle") or ""))
     alt_text = html.escape(str(pack.get("name") or operator))
@@ -90,6 +133,14 @@ def _render_card(pack: dict[str, Any], *, is_new: bool, col_width: int) -> str:
     title_prefix = "🆕 " if is_new else ""
     subtitle_line = f"      <sub>{subtitle}</sub><br />\n" if subtitle else ""
 
+    count_html = ""
+    if download_count is not None:
+        count_badge = _badge_url(f"📥 {download_count}", "4c566a")
+        count_html = (
+            f' <img src="{count_badge}" alt="累计下载 {download_count} 次"'
+            f' title="累计下载 {download_count} 次" />'
+        )
+
     return (
         f'    <td align="center" width="{col_width}%">\n'
         f'      <a href="{download_url}">\n'
@@ -97,14 +148,18 @@ def _render_card(pack: dict[str, Any], *, is_new: bool, col_width: int) -> str:
         f"      </a><br />\n"
         f"      <b>{title_prefix}{operator}</b><br />\n"
         f"{subtitle_line}"
-        f'      <a href="{download_url}">\n'
-        f'        <img src="{dl_badge}" alt="下载 {alt_text}" />\n'
-        f"      </a>\n"
+        f'      <a href="{download_url}"><img src="{dl_badge}" alt="下载 {alt_text}" /></a>{count_html}\n'
         f"    </td>"
     )
 
 
-def _render_grid(packs: list[dict[str, Any]], *, is_new: bool, cols: int) -> str:
+def _render_grid(
+    packs: list[dict[str, Any]],
+    *,
+    is_new: bool,
+    cols: int,
+    downloads_by_asset: dict[str, int] | None = None,
+) -> str:
     if not packs:
         return ""
     col_width = 100 // cols
@@ -113,7 +168,13 @@ def _render_grid(packs: list[dict[str, Any]], *, is_new: bool, cols: int) -> str
         chunk = packs[i : i + cols]
         rows.append("  <tr>")
         for pack in chunk:
-            rows.append(_render_card(pack, is_new=is_new, col_width=col_width))
+            asset_name = str(pack.get("asset_name") or "").strip()
+            dl_count = (
+                downloads_by_asset.get(asset_name, 0)
+                if downloads_by_asset is not None and downloads_by_asset
+                else None
+            )
+            rows.append(_render_card(pack, is_new=is_new, col_width=col_width, download_count=dl_count))
         for _ in range(cols - len(chunk)):
             rows.append(f'    <td width="{col_width}%"></td>')
         rows.append("  </tr>")
@@ -121,7 +182,7 @@ def _render_grid(packs: list[dict[str, Any]], *, is_new: bool, cols: int) -> str
     return "\n".join(rows)
 
 
-def generate_readme(repo_root: Path, *, cols: int = 4) -> str:
+def generate_readme(repo_root: Path, *, cols: int = 4, fetch_downloads: bool = True) -> str:
     catalog_path = repo_root / "catalog.json"
     catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
 
@@ -130,6 +191,7 @@ def generate_readme(repo_root: Path, *, cols: int = 4) -> str:
     updated_utc = str(catalog.get("updated_at_utc") or "").strip()
     updated_date = updated_utc[:10] if len(updated_utc) >= 10 else updated_utc
     packs: list[dict[str, Any]] = list(catalog.get("packs") or [])
+    downloads_by_asset = _fetch_asset_downloads(repo) if fetch_downloads else {}
 
     total_count = len(packs)
     e2_count = sum(1 for p in packs if "精二" in str(p.get("skin_subtitle") or ""))
@@ -227,7 +289,7 @@ def generate_readme(repo_root: Path, *, cols: int = 4) -> str:
                 '<a id="new-arrivals"></a>',
                 f"## 🆕 本期上新（`{release_tag}` · {len(new_packs)} 套）",
                 "",
-                _render_grid(new_packs, is_new=True, cols=cols),
+                _render_grid(new_packs, is_new=True, cols=cols, downloads_by_asset=downloads_by_asset),
                 "",
                 "---",
                 "",
@@ -240,7 +302,7 @@ def generate_readme(repo_root: Path, *, cols: int = 4) -> str:
                 '<a id="archive-packs"></a>',
                 f"## 📚 往期收录（{len(archive_packs)} 套）",
                 "",
-                _render_grid(archive_packs, is_new=False, cols=cols),
+                _render_grid(archive_packs, is_new=False, cols=cols, downloads_by_asset=downloads_by_asset),
                 "",
                 "---",
                 "",
@@ -252,7 +314,7 @@ def generate_readme(repo_root: Path, *, cols: int = 4) -> str:
                 '<a id="all-packs"></a>',
                 f"## 🖼️ 全部收录皮肤（{total_count} 套）",
                 "",
-                _render_grid(packs, is_new=False, cols=cols),
+                _render_grid(packs, is_new=False, cols=cols, downloads_by_asset=downloads_by_asset),
                 "",
                 "---",
                 "",
@@ -310,9 +372,18 @@ def main() -> int:
         action="store_true",
         help="Exit with non-zero status if README.md is out of date without writing",
     )
+    parser.add_argument(
+        "--no-downloads",
+        action="store_true",
+        help="Skip fetching per-skin download counts from GitHub Releases API",
+    )
     args = parser.parse_args()
 
-    rendered = generate_readme(args.repo_root, cols=max(1, args.cols))
+    rendered = generate_readme(
+        args.repo_root,
+        cols=max(1, args.cols),
+        fetch_downloads=not args.no_downloads,
+    )
     readme_path = args.repo_root / "README.md"
 
     if args.check:
