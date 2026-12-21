@@ -335,7 +335,7 @@
       </a><br />
       <b>凯尔希</b><br />
       <sub>时遗</sub><br />
-      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-kalts_sale14.zip"><img src="https://img.shields.io/badge/%E2%AC%87_29.4_MB-2ea44f?style=flat-square" alt="下载 凯尔希 · 时遗" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_102-4c566a?style=flat-square" alt="累计下载 102 次" title="累计下载 102 次" />
+      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-kalts_sale14.zip"><img src="https://img.shields.io/badge/%E2%AC%87_29.4_MB-2ea44f?style=flat-square" alt="下载 凯尔希 · 时遗" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_103-4c566a?style=flat-square" alt="累计下载 103 次" title="累计下载 103 次" />
     </td>
   </tr>
   <tr>
