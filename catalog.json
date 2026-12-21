@@ -2,8 +2,8 @@
   "schema_version": 1,
   "catalog_name": "明日方舟全动态皮肤合集（官方源）",
   "repo": "Kienan-Mengxi/bazaar-skin-packs",
-  "release_tag": "skins-v3",
-  "updated_at_utc": "2026-12-17T05:20:46Z",
+  "release_tag": "skins-v3.1",
+  "updated_at_utc": "2026-12-21T07:23:11Z",
   "packs": [
     {
       "pack_id": "local.arknights.haruka.iter6.planb",
@@ -13,11 +13,11 @@
       "skin_subtitle": "常世之幻",
       "display_name": "Haruka - Iteration Provident/VI（遥 - 常世之幻）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-haruka_iter6.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-haruka_iter6.zip",
-      "sha256": "19f7b498461aa1ca24b6d77f10a5859e34d7c0c78f513611e2c51c99f59213b6",
-      "size": 35767382,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-haruka_iter6.zip",
+      "sha256": "7bd54af18bbb9afb71b54a9d36b421a745a5862f0e02a40eeeb6c6dad586fced",
+      "size": 36256688,
       "thumb_rel": "thumbs/haruka_iter6.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/haruka_iter6.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/haruka_iter6.jpg",
@@ -29,7 +29,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "46c3deff27c7ab8a1dc7d432839523856914f405eada1c0f67d16c920b0c8b1f"
+      "thumb_sha256": "36564b9c8549578ba1f1805bc5abf74c0eaf74e61361af562e6dc2df611b9d44"
     },
     {
       "pack_id": "local.arknights.surtr.as6.planb",
@@ -39,11 +39,11 @@
       "skin_subtitle": "超然序曲",
       "display_name": "Surtr - Ambience Synesthesia/VII（史尔特尔 - 超然序曲）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-surtr_as6.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-surtr_as6.zip",
-      "sha256": "c45e663df2f212f78c69910578ac07310580c26dbde712d6966663a04f3c84b0",
-      "size": 27798626,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-surtr_as6.zip",
+      "sha256": "b72b540c3c971eababd3b90fa82ad540c7e9a97b187f5e609a399a96c2e78be1",
+      "size": 27779761,
       "thumb_rel": "thumbs/surtr_as6.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/surtr_as6.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/surtr_as6.jpg",
@@ -55,7 +55,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "019f77a1c1fb28f87a6b3597e5e5cc6b2b3f01be623a1cb57b0a5c7dda47539e"
+      "thumb_sha256": "791ed75db1ab4006b3068478b97980eacce2ed79ea17239a85d67761f46432e5"
     },
     {
       "pack_id": "local.arknights.dusk.nian12.planb",
@@ -65,11 +65,11 @@
       "skin_subtitle": "青玉砚",
       "display_name": "Dusk - 0011/XII（夕 - 青玉砚）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-dusk_nian12.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-dusk_nian12.zip",
-      "sha256": "cb8a25deb7e3a757da78bc2b53ef74c3fce8a73a68184aeb6c1ca7fb13645e88",
-      "size": 40953809,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-dusk_nian12.zip",
+      "sha256": "6e18add50c9fe9bd4887745d46e9ee4c2e98937feb96935328800265c628cefc",
+      "size": 40713896,
       "thumb_rel": "thumbs/dusk_nian12.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/dusk_nian12.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/dusk_nian12.jpg",
@@ -81,7 +81,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "51477bf34bb849e551ed69c0e326a3b5b87d1ac87e3846d9c6ec5e8d22802bdc"
+      "thumb_sha256": "8870f6a5a4f999cebc06ed7342382a3a19415b73153f4ba5aa45a67248e7fd97"
     },
     {
       "pack_id": "local.arknights.ling.nian12.planb",
@@ -91,11 +91,11 @@
       "skin_subtitle": "方遒卷",
       "display_name": "Ling - 0011/XII（令 - 方遒卷）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-ling_nian12.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-ling_nian12.zip",
-      "sha256": "023f29bd03b4845f9a358b1c02cb3309219d03cb2f44b1ffd3a3dd860ca01a0c",
-      "size": 37804404,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-ling_nian12.zip",
+      "sha256": "f51db596b08e1b86bfbc1aa842815d512f6484717cc39cf802fc439c06ef260d",
+      "size": 38019447,
       "thumb_rel": "thumbs/ling_nian12.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/ling_nian12.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/ling_nian12.jpg",
@@ -107,7 +107,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "5796b0a078cfb47e54f90ff11f9d4739cf25bdc32967084b5b421c22c93486f0"
+      "thumb_sha256": "e12b6eb43de2e05bd3565d9a8ca8dfe2ed1818fe8009af262431a91c9a90a0dc"
     },
     {
       "pack_id": "local.arknights.yu.nian12.planb",
@@ -117,11 +117,11 @@
       "skin_subtitle": "愿清晓",
       "display_name": "Yu - 0011/XII（余 - 愿清晓）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-yu_nian12.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-yu_nian12.zip",
-      "sha256": "2086f79cdb821aa9fd35aa27790c0d92c403c2759cd60f4f960d1e441f86e682",
-      "size": 43604899,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-yu_nian12.zip",
+      "sha256": "1687d69950adb42c53a5a1aa7e10ce83edaee1bf53261ba108cf3e86deca8ef2",
+      "size": 43767048,
       "thumb_rel": "thumbs/yu_nian12.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/yu_nian12.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/yu_nian12.jpg",
@@ -133,7 +133,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "ddbba74d9cd5f7db94b55939911bbda943200cfb481957af2fc2d074287a9ded"
+      "thumb_sha256": "6fe5d2054f03e47f1dba84334c635814aa4ddd3b34577f710e35c4bcc0a2a571"
     },
     {
       "pack_id": "local.arknights.etlchi.winter5.planb",
@@ -143,11 +143,11 @@
       "skin_subtitle": "耀目之蓝",
       "display_name": "Entelechia - Cambrian/V（隐德来希 - 耀目之蓝）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-etlchi_winter5.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-etlchi_winter5.zip",
-      "sha256": "f59f314bdb4b3a9b12eb63d9f8c72254422056db36673d6ad77bae95f2291cc6",
-      "size": 30991671,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-etlchi_winter5.zip",
+      "sha256": "27570fba8d495d68a51bde224035714ca897d7e7b9ee1f38956aa099fc3f30d6",
+      "size": 30821580,
       "thumb_rel": "thumbs/etlchi_winter5.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/etlchi_winter5.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/etlchi_winter5.jpg",
@@ -159,7 +159,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "cd40a09db975e78ff4e2637a1ce7972c2645d95a3d41a7337787f030177807b7"
+      "thumb_sha256": "f7891e3fb12c8e7359e19bf90a6fa28922a61324f6c896b7846aec348a897383"
     },
     {
       "pack_id": "local.arknights.shu.nlc1.planb",
@@ -169,11 +169,11 @@
       "skin_subtitle": "源远流长",
       "display_name": "Shu - Crossover（黍 - 源远流长）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-shu_nlc1.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-shu_nlc1.zip",
-      "sha256": "ec1fd4a7cfdb5584a0b274f30aee679f15f93e5d68d8f9756e7af96ebfdd382c",
-      "size": 39418386,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-shu_nlc1.zip",
+      "sha256": "d93b48e5479edd9103aba9be97cc087704de4b1f0d651c0ae5fef5cb85a690e5",
+      "size": 39404580,
       "thumb_rel": "thumbs/shu_nlc1.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/shu_nlc1.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/shu_nlc1.jpg",
@@ -185,7 +185,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "069f12307e66d887fdf4aeb7f33ccb645853e324e86ebebb677abdc9c2d069fe"
+      "thumb_sha256": "6bdae1fa734e50695636de38bc67a489a0cfe0ee76400fb56fda1b45cc9d75da"
     },
     {
       "pack_id": "local.arknights.chen2.boc6.planb",
@@ -195,11 +195,11 @@
       "skin_subtitle": "万重山",
       "display_name": "Ch'en the Holungday - Bloodline of Combat/VI（假日威龙陈 - 万重山）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-chen2_boc6.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-chen2_boc6.zip",
-      "sha256": "0d533e7ba3698b2cace3addc3c8ce4f2c5528c2eee5a74ec19915dffa87d6dc5",
-      "size": 30985114,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-chen2_boc6.zip",
+      "sha256": "873d858c8e990cd801f78ace593c5d7c636eae2284cfc8f0185204f4eee83745",
+      "size": 30853576,
       "thumb_rel": "thumbs/chen2_boc6.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/chen2_boc6.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/chen2_boc6.jpg",
@@ -211,7 +211,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "15c480e2c218b0d438480c411612a413d13dbf88298f075dd571841178ff30d4"
+      "thumb_sha256": "36437774a7c5cf1eb46d63dfbaabd1a203d95f7d135866ba0c75a5b02431008c"
     },
     {
       "pack_id": "local.arknights.necras.summer20.planb",
@@ -221,11 +221,11 @@
       "skin_subtitle": "夏卉 FA161",
       "display_name": "Necrass - Coral Coast/XX（死芒 - 夏卉 FA161）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-necras_summer20.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-necras_summer20.zip",
-      "sha256": "2518e80e69f14cc2068543ccaf4c8368f958157e0bfadb2a4f9494e8392462b7",
-      "size": 35978218,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-necras_summer20.zip",
+      "sha256": "e3ecf42c1561d1e2d10557bcaaf79ffac019c1a69f60c73154ce2b05983cb6b0",
+      "size": 35919631,
       "thumb_rel": "thumbs/necras_summer20.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/necras_summer20.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/necras_summer20.jpg",
@@ -237,7 +237,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "cb282b77a8582d71922251298068d8cfccfb60ff392b28201a89b309a7623793"
+      "thumb_sha256": "18fcae43a07d569d9b3e7d6861a889207c6f692d836e8b50e1de26f43c5ffda0"
     },
     {
       "pack_id": "local.arknights.thorn2.marthe9.planb",
@@ -247,11 +247,11 @@
       "skin_subtitle": "无际之帆",
       "display_name": "Thorns the Lodestar - MARTHE/IX（引星棘刺 - 无际之帆）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-thorn2_marthe9.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-thorn2_marthe9.zip",
-      "sha256": "a3a1cbea41db1373cda7527dd3eb0c5a6e0bc00f6c8cc42fcc6398ec14c8e6ca",
-      "size": 35182557,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-thorn2_marthe9.zip",
+      "sha256": "348b3762ff18091413af790b68b875d54f9647e8307879dc382e3c9f8ce47271",
+      "size": 35259151,
       "thumb_rel": "thumbs/thorn2_marthe9.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/thorn2_marthe9.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/thorn2_marthe9.jpg",
@@ -263,7 +263,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "26e1e374dbdf611f31e6b52dae03f93f273212a24572d0a9a56ee501660203fe"
+      "thumb_sha256": "32869cd609913374110a6e44cbebde1151a3ed6e01b6b36e72545d571ab8c507"
     },
     {
       "pack_id": "local.arknights.logos.as6.planb",
@@ -273,11 +273,11 @@
       "skin_subtitle": "辉煌的静谧",
       "display_name": "Logos - Ambience Synesthesia/VI（逻各斯 - 辉煌的静谧）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-logos_as6.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-logos_as6.zip",
-      "sha256": "cd037145a746755ffbc3dd2f27c127ddbff8274b81798057f9baedcff21bdcfc",
-      "size": 31575934,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-logos_as6.zip",
+      "sha256": "b98d688b05f93f5b18f783a34412dff6d3ef94d74b396cd0b23a1d8a54bd9b54",
+      "size": 31452231,
       "thumb_rel": "thumbs/logos_as6.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/logos_as6.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/logos_as6.jpg",
@@ -289,7 +289,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "318eca29dc2df5508fc4bfb9a9d8d0b53096c5e26ab218bce4ed771ff054e75c"
+      "thumb_sha256": "68131e34751e5890ed427b2c1c92379525a3d10ff4d32f84692260ac34f6a159"
     },
     {
       "pack_id": "local.arknights.reed2.summer17.planb",
@@ -299,11 +299,11 @@
       "skin_subtitle": "夏卉 FA075",
       "display_name": "Reed The Flame Shadow - Coral Coast/XVII（焰影苇草 - 夏卉 FA075）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-reed2_summer17.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-reed2_summer17.zip",
-      "sha256": "5cbed1de0e1f27e69151e3feb8668e40db8d209297ea01badcbe53ca479103ad",
-      "size": 30227036,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-reed2_summer17.zip",
+      "sha256": "ee9cec975931f290a22ef066287a94c602e6b6503f76a1b3686d861d9e5ca116",
+      "size": 30161433,
       "thumb_rel": "thumbs/reed2_summer17.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/reed2_summer17.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/reed2_summer17.jpg",
@@ -315,7 +315,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "73d7177e54fab2b900e8fd0c1370dd40c622c7dc9d8446a2a546352e31650808"
+      "thumb_sha256": "285063b5c3423d7ff774812cf12782489d654565638fd7a12711aff743137529"
     },
     {
       "pack_id": "local.arknights.cello.sale12.planb",
@@ -325,11 +325,11 @@
       "skin_subtitle": "无我唯识",
       "display_name": "Virtuosa - Test Collection/XIII（塑心 - 无我唯识）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-cello_sale12.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-cello_sale12.zip",
-      "sha256": "6cbd94206c9e5deacd260010efab8b0b63c98d72303929924295e1d3f0a91556",
-      "size": 34467252,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-cello_sale12.zip",
+      "sha256": "065d3bbd4f8f606546ee92fc86e25a0a6f01535adba7069fd59cb2a7c12d0125",
+      "size": 34540259,
       "thumb_rel": "thumbs/cello_sale12.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/cello_sale12.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/cello_sale12.jpg",
@@ -341,7 +341,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "7270a37011258538e4ec63b5ba16a34906384d9f358381ae49b7568b7ca8c08e"
+      "thumb_sha256": "b2cdd96f2135b88a92b53d4469f31c68e872cc5579f5181a4b2615209306058c"
     },
     {
       "pack_id": "local.arknights.angel2.iter6.base",
@@ -351,11 +351,11 @@
       "skin_subtitle": "寻翼之歌",
       "display_name": "Exusiai the New Covenant - Iteration Provident/VI（新约能天使 - 寻翼之歌）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-angel2_iter6.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-angel2_iter6.zip",
-      "sha256": "52d4340d8c5ddaec1d3762a5a0951cebfc0bb4d3acfe835f1d21b04540f70b54",
-      "size": 32941969,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-angel2_iter6.zip",
+      "sha256": "b1a75cfdf1ed473d82cc14dc41ac2be51edf30dbf822801fa5b75c54b0b5edf2",
+      "size": 32731582,
       "thumb_rel": "thumbs/angel2_iter6.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/angel2_iter6.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/angel2_iter6.jpg",
@@ -366,7 +366,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": false,
-      "thumb_sha256": "1db83a8c237c16919ce916861e7fcbb4cb9049677dcbd98448afc1f9e5da7c28"
+      "thumb_sha256": "fec25743d8a47f4585ff06af48a34a0ecb65260511d22b134409d9c29305fcaa"
     },
     {
       "pack_id": "local.arknights.kroos.sale14.base",
@@ -376,11 +376,11 @@
       "skin_subtitle": "星月漂流记",
       "display_name": "Kroos - Test Collection/XV（克洛丝 - 星月漂流记）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-kroos_sale14.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-kroos_sale14.zip",
-      "sha256": "f7e17b85afc7ec7a2768639c71321ab74b2bcabff4e9f19911f1cf22f92f918e",
-      "size": 27648399,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-kroos_sale14.zip",
+      "sha256": "0759cb9909a5b42799a000e038886b2546a43bc3a80c42b3291d0721fdb1653d",
+      "size": 27645651,
       "thumb_rel": "thumbs/kroos_sale14.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/kroos_sale14.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/kroos_sale14.jpg",
@@ -391,7 +391,7 @@
       ],
       "voice_count": 38,
       "has_pvp_anim": false,
-      "thumb_sha256": "177375e406758f6f1c64b09de1e5c3c035498daef8c7f8e9b3aa9f3ae634ae00"
+      "thumb_sha256": "b428c82dcdd62e315ac5c0ec8b8d61b9245866d0d96aca4bcc95662fb3578a37"
     },
     {
       "pack_id": "local.arknights.vvana.epoque59.planb",
@@ -401,11 +401,11 @@
       "skin_subtitle": "还愿礼 Ex-voto",
       "display_name": "Viviana - EPOQUE/LIX（薇薇安娜 - 还愿礼 Ex-voto）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-vvana_epoque59.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-vvana_epoque59.zip",
-      "sha256": "1c06bcec0bf74d2715437003d7221d88ea361226ef04e327c902a82a92490541",
-      "size": 39243472,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-vvana_epoque59.zip",
+      "sha256": "2444f9507bcffc76ac20deab4181692ed551a51a0a9cec4354be285467b4103b",
+      "size": 39002031,
       "thumb_rel": "thumbs/vvana_epoque59.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/vvana_epoque59.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/vvana_epoque59.jpg",
@@ -417,7 +417,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "1ed4f6b93db0afab657e38201f72c4298910b134f2ca0b087d02bb3174995f6f"
+      "thumb_sha256": "969467da1974ff789e08a05f645156ae79c9924adc1428d941bd4a27bd144e3f"
     },
     {
       "pack_id": "local.arknights.talulah.e2.planb",
@@ -427,11 +427,11 @@
       "skin_subtitle": "精二动态",
       "display_name": "Talulah - Elite 2（塔露拉 - 精二动态）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-talulah_e2.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-talulah_e2.zip",
-      "sha256": "32f8f4bc0edecd9694315c69f8e05c093ec90e62dbb2a3cb357bb5830161c61e",
-      "size": 34053730,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-talulah_e2.zip",
+      "sha256": "ebd9987f862e6a9f95823ecc59befab4067570c3ebda15b49373daa85809280b",
+      "size": 33810558,
       "thumb_rel": "thumbs/talulah_e2.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/talulah_e2.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/talulah_e2.jpg",
@@ -443,7 +443,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "e121a6c7f30ca6867ff40da1245617db2880a3778ec6a4d87aeef82096d0ec4b"
+      "thumb_sha256": "962e744b7dbb91874e9dcf8411a07ff2089c27b9a7d26b179dcf9f099788bed3"
     },
     {
       "pack_id": "local.arknights.svash2.sale20.base",
@@ -453,11 +453,11 @@
       "skin_subtitle": "雪覆伦城",
       "display_name": "SilverAsh the Reignfrost - Test Collection/XXII（凛御银灰 - 雪覆伦城）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-svash2_sale20.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-svash2_sale20.zip",
-      "sha256": "e85e828e794c89be22d7cb90582d0e5876445728da6b0aaf07a511871ea73c33",
-      "size": 41492666,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-svash2_sale20.zip",
+      "sha256": "1f1086512766f01f097845cced67b7792c597c30207b043397704e0120245e86",
+      "size": 41025902,
       "thumb_rel": "thumbs/svash2_sale20.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/svash2_sale20.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/svash2_sale20.jpg",
@@ -468,7 +468,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": false,
-      "thumb_sha256": "47e5a3c48191c4e92e85aacde06afe8ccd93054840ea12e4f7aea575d2c29a2b"
+      "thumb_sha256": "2d47f2c6b1cfc7721a2bfec7ad6293b4a416b71558b469a586e04e00b44e871f"
     },
     {
       "pack_id": "local.arknights.phatm2.sightseer4.planb",
@@ -478,11 +478,11 @@
       "skin_subtitle": "真我自扼",
       "display_name": "Tragodia - Misaligned Sightseer/IV（酒神 - 真我自扼）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-phatm2_sightseer4.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-phatm2_sightseer4.zip",
-      "sha256": "424c2b41e3f2b9f4181505aa79c802e83afbff999c2138e2c9b4380675a70be0",
-      "size": 42102140,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-phatm2_sightseer4.zip",
+      "sha256": "6a8112e2a42888b729b813fe3c4d6c7baad34664c9d999a6ee3f14c685a0ddf1",
+      "size": 41921869,
       "thumb_rel": "thumbs/phatm2_sightseer4.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/phatm2_sightseer4.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/phatm2_sightseer4.jpg",
@@ -494,7 +494,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "f31f5556524031cb1a11c4f1a7d75c98fc7cd80917174d9ac6fd13a79fa9710d"
+      "thumb_sha256": "077e82be4e496d687a3caa57cef6dfb691d11876c75febc93a23de80a408c02f"
     },
     {
       "pack_id": "local.arknights.rosmon.sale16.planb",
@@ -504,11 +504,11 @@
       "skin_subtitle": "轻盈一梦",
       "display_name": "Rosmontis - Test Collection/XVIII（迷迭香 - 轻盈一梦）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-rosmon_sale16.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-rosmon_sale16.zip",
-      "sha256": "37a579cf7f1597601032f7d59dee606942eb66be71e982c589c5d2139db2f1c2",
-      "size": 43765622,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-rosmon_sale16.zip",
+      "sha256": "92c094d0d25ab6b2d14435754880eb42ed1173307b6d09504d185f09778f8dfd",
+      "size": 43582596,
       "thumb_rel": "thumbs/rosmon_sale16.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/rosmon_sale16.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/rosmon_sale16.jpg",
@@ -520,7 +520,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "9efc1c531136081eb571d184a9cd838154e752c4f180b869d09c05151d0711f6"
+      "thumb_sha256": "fb50d3dccc6a5d3e34747df6760cbad44b46351906dd789d5f757dc6a4028948"
     },
     {
       "pack_id": "local.arknights.pepe.sightseer2.planb",
@@ -530,11 +530,11 @@
       "skin_subtitle": "星移",
       "display_name": "Pepe - Misaligned Sightseer/II（佩佩 - 星移）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-pepe_sightseer2.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-pepe_sightseer2.zip",
-      "sha256": "3fa57cd54495876ad4f3be34d6c7d85e61071617c0e334bbc66c146e90c8f6bb",
-      "size": 37941466,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-pepe_sightseer2.zip",
+      "sha256": "dfe02c40c65653d104626779c3439b7901510646d54bbff6f31c2a402aa41e5c",
+      "size": 37691370,
       "thumb_rel": "thumbs/pepe_sightseer2.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/pepe_sightseer2.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/pepe_sightseer2.jpg",
@@ -546,7 +546,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "eafed1415dabc7f67e80ad491c2e47ba2a1f43a0e0be57cc509fc0e17ac80965"
+      "thumb_sha256": "7d7958ec9eaa051852e276548a86cc3f44c895423e4b52cdade4db301a3dab3b"
     },
     {
       "pack_id": "local.arknights.wisdel.sale14.planb",
@@ -556,11 +556,11 @@
       "skin_subtitle": "超新星",
       "display_name": "Wiš'adel - Test Collection/XV（维什戴尔 - 超新星）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-wisdel_sale14.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-wisdel_sale14.zip",
-      "sha256": "45e6f026a20116161b75372f45502097f9ddae03d7f89b26be635cfb05a55137",
-      "size": 35171624,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-wisdel_sale14.zip",
+      "sha256": "8be3bc3f23a42f65a871445d78eb22bfdf1953e117b827c6ff07395482387199",
+      "size": 35255827,
       "thumb_rel": "thumbs/wisdel_sale14.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/wisdel_sale14.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/wisdel_sale14.jpg",
@@ -572,7 +572,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "671d7c773afcacf33fa13f9ec5bd75d749a9a890b10582790aed9b7a2a1da327"
+      "thumb_sha256": "e83e5071d437fba5a2620d2d7b71d5cc9d056487b6a103431f5b95b1bc0cf445"
     },
     {
       "pack_id": "local.arknights.sbell2.as8.planb",
@@ -582,11 +582,11 @@
       "skin_subtitle": "曙光祝颂",
       "display_name": "Pramanix the Prerita - Ambience Synesthesia/IX（圣聆初雪 - 曙光祝颂）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-sbell2_as8.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-sbell2_as8.zip",
-      "sha256": "60ca6ff6713080fa1111409ae0bb124965a8167696b5d0a71fdbe15207f95d21",
-      "size": 43028682,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-sbell2_as8.zip",
+      "sha256": "dbd840e982359784174fec15e1604376a251cc438b9ddb350120caf82e0782ff",
+      "size": 42929938,
       "thumb_rel": "thumbs/sbell2_as8.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/sbell2_as8.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/sbell2_as8.jpg",
@@ -598,7 +598,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "0e39e98c73bcb0d976d91fbc398ea935fa16d95caf95e2c0fcd6e0ca83c589bd"
+      "thumb_sha256": "9c4438e90336ee3d38444e2a2ec7b1f4c4133bfd2a1e06c8ed4f0d09f4d8e80f"
     },
     {
       "pack_id": "local.arknights.siege2.epoque50.planb",
@@ -608,11 +608,11 @@
       "skin_subtitle": "光耀之途",
       "display_name": "Vina Victoria - EPOQUE/XLIX（维娜·维多利亚 - 光耀之途）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-siege2_epoque50.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-siege2_epoque50.zip",
-      "sha256": "13913f7ac39a1162ff7d31ad6dbf638805816f18c3988af6025c490583cc57a6",
-      "size": 34157543,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-siege2_epoque50.zip",
+      "sha256": "5d1dd6d8d0a6784ad53544c688a9c1228f5d3f95d07733c5611ef3587229f449",
+      "size": 34322593,
       "thumb_rel": "thumbs/siege2_epoque50.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/siege2_epoque50.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/siege2_epoque50.jpg",
@@ -624,7 +624,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "5088aa1b9f59d40a91d846ee8e3cfb7c8e75e976f342833b60a5d38e1c560f74"
+      "thumb_sha256": "b1325651da55754ea430a19f4a3706e47259ce7e0598c26a986d36c054998123"
     },
     {
       "pack_id": "local.arknights.blkkgt.witch5.planb",
@@ -634,11 +634,11 @@
       "skin_subtitle": "暗月的影子",
       "display_name": "Degenbrecher - Witch Feast/V（锏 - 暗月的影子）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-blkkgt_witch5.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-blkkgt_witch5.zip",
-      "sha256": "75e215ec7a8358aa921a1f87431d96c00d8106c13edca53309c2d64fee0784b3",
-      "size": 32304494,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-blkkgt_witch5.zip",
+      "sha256": "7dc6ac9ff13b71c8552416599a6e0871d4d1611f5fe52dfd44686909a417df09",
+      "size": 32123850,
       "thumb_rel": "thumbs/blkkgt_witch5.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/blkkgt_witch5.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/blkkgt_witch5.jpg",
@@ -650,7 +650,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "bdf60c4cfa61c123a12de8b9ac6d0e91efd1c8d49d935c9acbae6ef451d43eba"
+      "thumb_sha256": "9ca7a56bb7bf12730791ec6a03dad07d2d57d8eaf78877b8dcdb54170a859173"
     },
     {
       "pack_id": "local.vanessa.ines.boc8.planb",
@@ -660,11 +660,11 @@
       "skin_subtitle": "燃烧天穹下",
       "display_name": "Ines - Bloodline of Combat/VIII（伊内丝 - 燃烧天穹下）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-vanessa_ines.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-vanessa_ines.zip",
-      "sha256": "be3fbbb88a80ab1ace400df5614bd5d74812bbff6c4b52e578e62706d05e034f",
-      "size": 29833038,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-vanessa_ines.zip",
+      "sha256": "6e6356fd033d71976855a8d42d49f672d02633f2a7d968d34cceeff8676e874a",
+      "size": 29424881,
       "thumb_rel": "thumbs/vanessa_ines.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/vanessa_ines.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/vanessa_ines.jpg",
@@ -676,7 +676,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "b7b4ef33a9bf35194a2d804e97281b89e2d18863ea572b01a3ff06275b48212f"
+      "thumb_sha256": "fc43cbce136be277eca918ade45b1818c6350681e1566952c6e2425c255256f3"
     },
     {
       "pack_id": "local.arknights.svash2.e2.planb",
@@ -686,11 +686,11 @@
       "skin_subtitle": "精二动态",
       "display_name": "SilverAsh the Reignfrost - Elite 2（凛御银灰 - 精二动态）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-svash2_e2.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-svash2_e2.zip",
-      "sha256": "7fabcf9503502d6300fcfa5e3237d88bfaa548d66cedb019022a63c8cf603c58",
-      "size": 44909063,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-svash2_e2.zip",
+      "sha256": "56a5a4cde96844e1b9d2e330a0cf3014041dbc5759b7aafce1cc2d16916bb388",
+      "size": 44613101,
       "thumb_rel": "thumbs/svash2_e2.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/svash2_e2.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/svash2_e2.jpg",
@@ -702,7 +702,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "ba14914cc325aa1ee602541d78d97664feab917b2cec185311d4dcc42a296186"
+      "thumb_sha256": "fda9569547e33feee419be6a2e452eb5f796bf26ea5370fb63d1d64c4a6d356b"
     },
     {
       "pack_id": "local.arknights.amiya2.sale16.base",
@@ -712,11 +712,11 @@
       "skin_subtitle": "于万千宇宙之中",
       "display_name": "Amiya - Test Collection/XVIII（阿米娅 - 于万千宇宙之中）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-amiya2_sale16.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-amiya2_sale16.zip",
-      "sha256": "4150d79285eb2c902a8d1703d17303b4f8eff32d5672ff367efc06cada2eba5c",
-      "size": 33825851,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-amiya2_sale16.zip",
+      "sha256": "9ed9819a02caabb690dc00fc160305a3403a0721a7ac386bc77387515642d787",
+      "size": 33915974,
       "thumb_rel": "thumbs/amiya2_sale16.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/amiya2_sale16.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/amiya2_sale16.jpg",
@@ -727,7 +727,7 @@
       ],
       "voice_count": 37,
       "has_pvp_anim": false,
-      "thumb_sha256": "e51ca742cfdde74a0505b39bdb74b36581002ff8f9ec1fadae81f3a8cd628d80"
+      "thumb_sha256": "5df9cefa28cfbd0d4fa36af163e6dfbe836d04f3497a6b1b57428ac409c101de"
     },
     {
       "pack_id": "local.arknights.amiya3.sale13.planb",
@@ -737,11 +737,11 @@
       "skin_subtitle": "寰宇独奏",
       "display_name": "Amiya - Test Collection/XIV（阿米娅 - 寰宇独奏）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-amiya3_sale13.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-amiya3_sale13.zip",
-      "sha256": "3cd9a0583d84597bd0b80841edb707925ef3e1ea5ec7728d9cbacce5ce135d2b",
-      "size": 29478694,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-amiya3_sale13.zip",
+      "sha256": "04a65e243032cfa6306d7b5cc895a8a6877df6d10137c23c819a4623289b3a85",
+      "size": 29383276,
       "thumb_rel": "thumbs/amiya3_sale13.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/amiya3_sale13.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/amiya3_sale13.jpg",
@@ -753,7 +753,7 @@
       ],
       "voice_count": 37,
       "has_pvp_anim": true,
-      "thumb_sha256": "223d52d7863736a3efd7e6ab29996ad0878b2ccab908d4755d024521dbf7694c"
+      "thumb_sha256": "9cb07dd61e3107485698ecd59bee9502b2068f1698782b1942f54c692706e48d"
     },
     {
       "pack_id": "local.arknights.angel2.e2.planb",
@@ -763,11 +763,11 @@
       "skin_subtitle": "精二动态",
       "display_name": "Exusiai the New Covenant - Elite 2（新约能天使 - 精二动态）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-angel2_e2.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-angel2_e2.zip",
-      "sha256": "033448a18af9d5f8fe0a6c688418b035e3f85083c725ceb6f1d72f02527b68c4",
-      "size": 36351648,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-angel2_e2.zip",
+      "sha256": "551391f764152457e92c625c360f7e26f0d560dbac99072569a1da4c6c6711f2",
+      "size": 36102069,
       "thumb_rel": "thumbs/angel2_e2.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/angel2_e2.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/angel2_e2.jpg",
@@ -779,7 +779,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "cbe75f6ba2f79029c6b5473c065295b09af799d42126dfa5b6e5c2044e35297c"
+      "thumb_sha256": "69bf3f6d36509f7b375bb8f02e764bc7e91e57a660a04c681cbcb3e93f153734"
     },
     {
       "pack_id": "local.arknights.kalts2.e2.planb",
@@ -789,11 +789,11 @@
       "skin_subtitle": "精二动态",
       "display_name": "Kal'tsit·Esperanta - Elite 2（凯尔希·思衡托 - 精二动态）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-kalts2_e2.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-kalts2_e2.zip",
-      "sha256": "d3e21ae228632105dfbf48305a6cd63c9a3721247eb981ac195cf17d0697a60d",
-      "size": 35436102,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-kalts2_e2.zip",
+      "sha256": "ba2f307474dbe2bebd227e51e118c8d5811a11f5f92e17063702e98a4df27017",
+      "size": 35206743,
       "thumb_rel": "thumbs/kalts2_e2.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/kalts2_e2.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/kalts2_e2.jpg",
@@ -805,7 +805,7 @@
       ],
       "voice_count": 59,
       "has_pvp_anim": true,
-      "thumb_sha256": "859c0cc5e0d4d253ad3caf4efecc5ab9507762e224366379b122f230d31f237a"
+      "thumb_sha256": "9e31683629ef423bb5c0711fa9199ec86deb406dfdb7d8d11428bd19f1e2b2fe"
     },
     {
       "pack_id": "local.arknights.kalts.sale14.base",
@@ -815,11 +815,11 @@
       "skin_subtitle": "时遗",
       "display_name": "Kal'tsit - Test Collection/XVI（凯尔希 - 时遗）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-kalts_sale14.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-kalts_sale14.zip",
-      "sha256": "905ba87fb6ee93f8b2718337c4c29108a77a602d58fb93571a73c065c31c18eb",
-      "size": 30923751,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-kalts_sale14.zip",
+      "sha256": "a0f50c504f30560e3f35f55d25e42e0c917b69bffb656dd94d2630b4cad84d53",
+      "size": 30747745,
       "thumb_rel": "thumbs/kalts_sale14.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/kalts_sale14.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/kalts_sale14.jpg",
@@ -830,7 +830,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": false,
-      "thumb_sha256": "4161fdcd09179e95db157a439f276d150a00957afbc935d55f29816c0b97a4a9"
+      "thumb_sha256": "057258a9d5278144f477ce406625fba700eba6d26a411f55f197409dceec882d"
     },
     {
       "pack_id": "local.arknights.mlynar.epoque28.planb",
@@ -840,11 +840,11 @@
       "skin_subtitle": "远路",
       "display_name": "Mlynar - EPOQUE/XXVIII（玛恩纳 - 远路）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-mlynar_epoque28.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-mlynar_epoque28.zip",
-      "sha256": "34d9a3f628869c62a45a6201f689252cbdf6975576acc30151124d337aca1b83",
-      "size": 51339648,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-mlynar_epoque28.zip",
+      "sha256": "6299f7c7add635cce9604d1ffda172243e3685ca9642c923f54df8814a34c16a",
+      "size": 50650236,
       "thumb_rel": "thumbs/mlynar_epoque28.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/mlynar_epoque28.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/mlynar_epoque28.jpg",
@@ -856,7 +856,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "7f9ee2163b36a85d1382c68fd7a3d0a722d92af7acc16b9804efbb43d622127b"
+      "thumb_sha256": "628d17b41b44a0e8389abd0098137451cae78cafa1056ee8822015cb3e1d9eae"
     },
     {
       "pack_id": "local.arknights.skadi2.e2.planb",
@@ -866,11 +866,11 @@
       "skin_subtitle": "精二动态",
       "display_name": "Skadi the Corrupting Heart - Elite 2（浊心斯卡蒂 - 精二动态）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-skadi2_e2.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-skadi2_e2.zip",
-      "sha256": "0672d10232616d91a71b1d5b76feb209d7bd2ac743f78eba704b99586a0477d5",
-      "size": 37651563,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-skadi2_e2.zip",
+      "sha256": "cf3af74861eb7efdad353bd9e94aaedac41b3e1b97d6d5e3f034ab1eeddc51fc",
+      "size": 37546428,
       "thumb_rel": "thumbs/skadi2_e2.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/skadi2_e2.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/skadi2_e2.jpg",
@@ -882,7 +882,7 @@
       ],
       "voice_count": 53,
       "has_pvp_anim": true,
-      "thumb_sha256": "df046b3af201144dbb5398ff4d50485db0169fe9c398839bf989c93c3bcbe750"
+      "thumb_sha256": "82cca8ce3de9a24f1830b219ef8fa5f81501b94c711d160a9b22fc200ebb8986"
     },
     {
       "pack_id": "local.arknights.cello.e2.planb",
@@ -892,11 +892,11 @@
       "skin_subtitle": "精二动态",
       "display_name": "Virtuosa - Elite 2（塑心 - 精二动态）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-cello_e2.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-cello_e2.zip",
-      "sha256": "d95b1e4d33ccfe1c8a02ebb1e644804e2ea687ab0effeed1a226acf5b50e0c0a",
-      "size": 35066538,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-cello_e2.zip",
+      "sha256": "dd0cf67e39a8f4e46c02e66dedc03d96183ea895ffc98fd191cb5541a5e92117",
+      "size": 34874252,
       "thumb_rel": "thumbs/cello_e2.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/cello_e2.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/cello_e2.jpg",
@@ -908,7 +908,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "22a50ed5641c36f72a8f66365183d30aabaf3f9627fb41aa9d04a5e490aac89c"
+      "thumb_sha256": "33243ec92112ef3e4568c555bbbf6f3e52f992e3e4996909bbcf60bc70c02d80"
     },
     {
       "pack_id": "local.arknights.cetsyr.epoque50.planb",
@@ -918,11 +918,11 @@
       "skin_subtitle": "追悼",
       "display_name": "Civilight Eterna - EPOQUE/XLIX（魔王 - 追悼）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-cetsyr_epoque50.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-cetsyr_epoque50.zip",
-      "sha256": "315d80210744664b5f042c851471903aae309d4fa854ccbbd11679e6ad6a86ee",
-      "size": 35728751,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-cetsyr_epoque50.zip",
+      "sha256": "df702515fe0668ecb405f1ef3705e88b0331694fbc29e207a05ac8764ff08d47",
+      "size": 35541325,
       "thumb_rel": "thumbs/cetsyr_epoque50.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/cetsyr_epoque50.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/cetsyr_epoque50.jpg",
@@ -934,7 +934,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "b9dae06ef2b27771858a8dd98f3cfc9045c79283a57a9d3187c5b834a7eae03d"
+      "thumb_sha256": "350816305d60e63ad980d78e8331bf1b0ce446a0b843a2080f1cc384cbd35635"
     },
     {
       "pack_id": "local.arknights.gdglow.summer12.planb",
@@ -944,11 +944,11 @@
       "skin_subtitle": "夏卉 FA394",
       "display_name": "Goldenglow - Coral Coast/XII（澄闪 - 夏卉 FA394）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-gdglow_summer12.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-gdglow_summer12.zip",
-      "sha256": "4344d073a8fbf36d66502959e5041825e02358820abb0ab4bbf9697b4e9e1ac8",
-      "size": 31792175,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-gdglow_summer12.zip",
+      "sha256": "9ec2cc551a7870218ecdaa01c5a1158129d517e9f58ee1cbe14c2643aa968c2d",
+      "size": 31587123,
       "thumb_rel": "thumbs/gdglow_summer12.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/gdglow_summer12.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/gdglow_summer12.jpg",
@@ -960,7 +960,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "b38a5dac254f426c2837dd0c0edbf975f0bc90bceee44a71ade7b49aa58d33b6"
+      "thumb_sha256": "ffe4823d8b7867041fa3059e5da71d43faa573807e4c0de17b29ba1185294b17"
     },
     {
       "pack_id": "local.arknights.aglna2.e2.planb",
@@ -970,11 +970,11 @@
       "skin_subtitle": "精二动态",
       "display_name": "Angelina the Mellow Wish - Elite 2（予愿安洁莉娜 - 精二动态）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-aglna2_e2.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-aglna2_e2.zip",
-      "sha256": "31eb32edd6961e72ab5dc98972839132d06aa1705b0f6e2f9dff978e67b33886",
-      "size": 36130389,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-aglna2_e2.zip",
+      "sha256": "a30bdce8f0e5df45d4ca3a288df566a36b34807df7d775da72142f41c8267591",
+      "size": 35891870,
       "thumb_rel": "thumbs/aglna2_e2.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/aglna2_e2.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/aglna2_e2.jpg",
@@ -986,7 +986,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "3f974503277951323ca9dd0f32679d16bd9a440d712af55efde2be990357bf06"
+      "thumb_sha256": "c8fd0cd14a5ae9c5210041b60d2062d71cf9276952929d87db9f4a2c42c2aaa7"
     },
     {
       "pack_id": "local.arknights.shu.nian11.planb",
@@ -996,11 +996,11 @@
       "skin_subtitle": "春日宴",
       "display_name": "Shu - 0011/XI（黍 - 春日宴）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-shu_nian11.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-shu_nian11.zip",
-      "sha256": "a1da0a950916670ac50950e00cca387bd28b7835555d4fbf695cdfea4c43d2c6",
-      "size": 32258100,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-shu_nian11.zip",
+      "sha256": "1eb850ddcb53c2cee172beeed9ac6b896663def43e7a9f0fa34db3c8ae5ee510",
+      "size": 32104252,
       "thumb_rel": "thumbs/shu_nian11.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/shu_nian11.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/shu_nian11.jpg",
@@ -1012,7 +1012,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "5191a86b48f5e12c1caa6925e5d2a336aad093558fa151e2da5d8e4a31afccd8"
+      "thumb_sha256": "bda144b342c82836c235ef902529e53a1e476cba090cc91fa82b4c1d1c92ef8b"
     },
     {
       "pack_id": "local.arknights.wang.e2.planb",
@@ -1022,11 +1022,11 @@
       "skin_subtitle": "精二动态",
       "display_name": "Wang - Elite 2（望 - 精二动态）",
       "series": "明日方舟",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "asset_name": "arknights-wang_e2.zip",
-      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3/arknights-wang_e2.zip",
-      "sha256": "29b0c92526b965f733ba1cb9cf2f1dbffa12ae78ea31f87916ed930c900c5f8b",
-      "size": 42933965,
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.1/arknights-wang_e2.zip",
+      "sha256": "6d476580702e0eaccab57a298500f188361480c21831cb1645929208f9b72e64",
+      "size": 42756943,
       "thumb_rel": "thumbs/wang_e2.jpg",
       "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/wang_e2.jpg",
       "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/wang_e2.jpg",
@@ -1038,7 +1038,7 @@
       ],
       "voice_count": 39,
       "has_pvp_anim": true,
-      "thumb_sha256": "f7accb820442fa93c64cf19e89557348b2f0b49cb1893b0d8f9adc1092ec8670"
+      "thumb_sha256": "80d7848087ed09727a4bc7f661d14d51ef3d6b6b3bae3650d5dd67c8a733fd1e"
     }
   ]
 }
