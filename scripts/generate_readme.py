@@ -18,6 +18,8 @@ from typing import Any
 MANAGER_REPO = "Kienan-Mengxi/bazaar-skin-manager-lite"
 PAGES_URL = "https://kienan-mengxi.github.io/bazaar-skin-packs/"
 QQ_GROUP_NUMBER = "1139572470"
+BACKUP_NETDISK_URL = "https://pan.quark.cn/s/f546f6fae84e"
+BACKUP_NETDISK_CODE = "KZKp"
 
 
 def _format_mb(size_bytes: int) -> str:
@@ -208,6 +210,7 @@ def generate_readme(repo_root: Path, *, cols: int = 4, fetch_downloads: bool = T
     btn_manager = f"https://img.shields.io/badge/{urllib.parse.quote('🚀_下载皮肤管理器_(推荐一键安装)')}-2ea44f?style=for-the-badge"
     btn_pages = f"https://img.shields.io/badge/{urllib.parse.quote('🌐_网页版皮肤图鉴_(支持搜索筛选)')}-2f81f7?style=for-the-badge"
     btn_releases = f"https://img.shields.io/badge/{urllib.parse.quote('📦_查看全部_Release_资源')}-6f42c1?style=for-the-badge"
+    btn_netdisk = f"https://img.shields.io/badge/{urllib.parse.quote(f'☁️_备用夸克网盘_(提取码_{BACKUP_NETDISK_CODE})')}-0078D6?style=for-the-badge"
 
     nav_links = []
     if new_packs:
@@ -262,6 +265,10 @@ def generate_readme(repo_root: Path, *, cols: int = 4, fetch_downloads: bool = T
         f'  <a href="https://github.com/{repo}/releases/latest">',
         f'    <img src="{btn_releases}" alt="查看全部 Release 资源" />',
         "  </a>",
+        "  &nbsp;",
+        f'  <a href="{BACKUP_NETDISK_URL}">',
+        f'    <img src="{btn_netdisk}" alt="备用夸克网盘下载" />',
+        "  </a>",
         "</p>",
         "",
         "<p>",
@@ -275,7 +282,8 @@ def generate_readme(repo_root: Path, *, cols: int = 4, fetch_downloads: bool = T
         "> [!TIP]",
         f"> **推荐一键安装**：无需在此页面逐个手动下载！直接打开 **[大巴扎 Mod 皮肤管理器](https://github.com/{MANAGER_REPO})**，点击顶部 **「在线皮肤库」** 即可享受**国内多节点加速**、SHA-256 自动校验、排队批量下载与一键更新。  ",
         f"> **手动安装方式**：点击下方画廊中任意皮肤卡片或下载按钮获取 `.zip`，直接拖入管理器窗口任意位置即可导入。  ",
-        f"> **交互式检索**：也可以访问 **[网页版皮肤图鉴]({PAGES_URL})** 按关键词搜索、按标签筛选、点击查看大图或一键复制加速下载链接。",
+        f"> **交互式检索**：也可以访问 **[网页版皮肤图鉴]({PAGES_URL})** 按关键词搜索、按标签筛选、点击查看大图或一键复制加速下载链接。  ",
+        f"> **备用网盘下载**：若通过 GitHub 下载缓慢，可使用备用夸克网盘链接：<{BACKUP_NETDISK_URL}> ｜ 提取码：**`{BACKUP_NETDISK_CODE}`**",
         "",
         f"当前目录版本：**`{release_tag}`** · 共收录 **{total_count}** 套皮肤（**{costume_count}** 套动态时装 + **{e2_count}** 套精二动态，其中 **{pvp_count}** 套含 PvP 开战演出）· 更新日期：`{updated_date}`",
         "",
