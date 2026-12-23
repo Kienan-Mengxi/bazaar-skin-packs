@@ -204,6 +204,21 @@ def generate_readme(repo_root: Path, *, cols: int = 4, fetch_downloads: bool = T
     new_packs = [p for p in packs if str(p.get("slug") or "") in new_slugs]
     archive_packs = [p for p in packs if str(p.get("slug") or "") not in new_slugs]
 
+    total_downloads = sum(downloads_by_asset.values()) if downloads_by_asset else 0
+    if total_downloads > 0:
+        dl_value = urllib.parse.quote(f"{total_downloads:,}", safe="")
+        downloads_badge = (
+            f"https://img.shields.io/badge/{urllib.parse.quote('累计下载')}"
+            f"-{dl_value}_{urllib.parse.quote('次')}-2ea44f?style=flat-square"
+        )
+        downloads_alt = f"累计下载 {total_downloads:,} 次"
+    else:
+        downloads_badge = (
+            f"https://img.shields.io/github/downloads/{repo}/total"
+            f"?style=flat-square&color=2ea44f&label={urllib.parse.quote('累计下载')}"
+        )
+        downloads_alt = "Downloads"
+
     count_badge = f"https://img.shields.io/badge/{urllib.parse.quote('收录皮肤')}-{total_count}_{urllib.parse.quote('套')}-e85d9e?style=flat-square"
     spine_badge = f"https://img.shields.io/badge/Spine-4.2_{urllib.parse.quote('全动态')}-f0883e?style=flat-square"
     qq_badge = f"https://img.shields.io/badge/{urllib.parse.quote('QQ交流群')}-{QQ_GROUP_NUMBER}-12B7F5?style=flat-square&logo=tencentqq&logoColor=white"
@@ -245,7 +260,7 @@ def generate_readme(repo_root: Path, *, cols: int = 4, fetch_downloads: bool = T
         "  </a>",
         f'  <img src="{count_badge}" alt="收录皮肤 {total_count} 套" />',
         f'  <a href="https://github.com/{repo}/releases">',
-        f'    <img src="https://img.shields.io/github/downloads/{repo}/total?style=flat-square&color=2ea44f&label={urllib.parse.quote("累计下载")}" alt="Downloads" />',
+        f'    <img src="{downloads_badge}" alt="{downloads_alt}" />',
         "  </a>",
         f'  <img src="{spine_badge}" alt="Spine 4.2 全动态" />',
         '  <a href="#feedback">',

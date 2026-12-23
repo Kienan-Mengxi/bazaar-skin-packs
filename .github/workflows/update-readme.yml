@@ -8,8 +8,8 @@ on:
       - "catalog.json"
       - "scripts/generate_readme.py"
   schedule:
-    # 每日 UTC 00:00（北京时间 08:00）自动刷新每款皮肤累计下载量
-    - cron: "0 0 * * *"
+    # 每 6 小时自动刷新总下载量与每款皮肤累计下载量
+    - cron: "0 */6 * * *"
   workflow_dispatch:
 
 permissions:
