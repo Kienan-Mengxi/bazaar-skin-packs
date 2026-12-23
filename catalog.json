@@ -2,9 +2,35 @@
   "schema_version": 1,
   "catalog_name": "明日方舟全动态皮肤合集（官方源）",
   "repo": "Kienan-Mengxi/bazaar-skin-packs",
-  "release_tag": "skins-v3.2",
-  "updated_at_utc": "2026-12-21T08:21:58Z",
+  "release_tag": "skins-v3.3",
+  "updated_at_utc": "2026-12-23T15:44:05Z",
   "packs": [
+    {
+      "pack_id": "local.arknights.amiya.sale21.planb",
+      "slug": "amiya_sale21",
+      "name": "阿米娅 · 溶溶月",
+      "operator": "阿米娅",
+      "skin_subtitle": "溶溶月",
+      "display_name": "Amiya - Test Collection/XXI（阿米娅 - 溶溶月）",
+      "series": "明日方舟",
+      "version": "3.3.0",
+      "asset_name": "arknights-amiya_sale21.zip",
+      "download_url": "https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.3/arknights-amiya_sale21.zip",
+      "sha256": "e6aa2cd88254c28d0b749299230620d026bc93473d0cdfa84f0cf25e4d6c1ec3",
+      "size": 25360137,
+      "thumb_rel": "thumbs/amiya_sale21.jpg",
+      "thumb_url": "https://cdn.jsdelivr.net/gh/Kienan-Mengxi/bazaar-skin-packs@main/thumbs/amiya_sale21.jpg",
+      "thumb_fallback_url": "https://raw.githubusercontent.com/Kienan-Mengxi/bazaar-skin-packs/main/thumbs/amiya_sale21.jpg",
+      "thumb_sha256": "ef5cf56a20eec5c0356f92b70e8753d76fca2ba5bd912a0ee7f24ef6620e1eb4",
+      "tags": [
+        "全动态",
+        "3D动态头像",
+        "日配语音",
+        "PvP演出"
+      ],
+      "voice_count": 38,
+      "has_pvp_anim": true
+    },
     {
       "pack_id": "local.arknights.haruka.iter6.planb",
       "slug": "haruka_iter6",
