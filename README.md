@@ -15,7 +15,7 @@
   </a>
   <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%9A%AE%E8%82%A4-41_%E5%A5%97-e85d9e?style=flat-square" alt="收录皮肤 41 套" />
   <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases">
-    <img src="https://img.shields.io/badge/%E7%B4%AF%E8%AE%A1%E4%B8%8B%E8%BD%BD-5%2C210_%E6%AC%A1-2ea44f?style=flat-square" alt="累计下载 5,210 次" />
+    <img src="https://img.shields.io/badge/%E7%B4%AF%E8%AE%A1%E4%B8%8B%E8%BD%BD-5%2C227_%E6%AC%A1-2ea44f?style=flat-square" alt="累计下载 5,227 次" />
   </a>
   <img src="https://img.shields.io/badge/Spine-4.2_%E5%85%A8%E5%8A%A8%E6%80%81-f0883e?style=flat-square" alt="Spine 4.2 全动态" />
   <a href="#feedback">
@@ -74,7 +74,7 @@
       </a><br />
       <b>🆕 阿米娅</b><br />
       <sub>溶溶月</sub><br />
-      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.3/arknights-amiya_sale21.zip"><img src="https://img.shields.io/badge/%E2%AC%87_24.2_MB-2ea44f?style=flat-square" alt="下载 阿米娅 · 溶溶月" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_42-4c566a?style=flat-square" alt="累计下载 42 次" title="累计下载 42 次" />
+      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.3/arknights-amiya_sale21.zip"><img src="https://img.shields.io/badge/%E2%AC%87_24.2_MB-2ea44f?style=flat-square" alt="下载 阿米娅 · 溶溶月" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_43-4c566a?style=flat-square" alt="累计下载 43 次" title="累计下载 43 次" />
     </td>
     <td width="25%"></td>
     <td width="25%"></td>
@@ -103,7 +103,7 @@
       </a><br />
       <b>史尔特尔</b><br />
       <sub>超然序曲</sub><br />
-      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-surtr_as6.zip"><img src="https://img.shields.io/badge/%E2%AC%87_26.5_MB-2ea44f?style=flat-square" alt="下载 史尔特尔 · 超然序曲" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_103-4c566a?style=flat-square" alt="累计下载 103 次" title="累计下载 103 次" />
+      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-surtr_as6.zip"><img src="https://img.shields.io/badge/%E2%AC%87_26.5_MB-2ea44f?style=flat-square" alt="下载 史尔特尔 · 超然序曲" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_104-4c566a?style=flat-square" alt="累计下载 104 次" title="累计下载 104 次" />
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-dusk_nian12.zip">
@@ -119,7 +119,7 @@
       </a><br />
       <b>令</b><br />
       <sub>方遒卷</sub><br />
-      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-ling_nian12.zip"><img src="https://img.shields.io/badge/%E2%AC%87_36.2_MB-2ea44f?style=flat-square" alt="下载 令 · 方遒卷" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_95-4c566a?style=flat-square" alt="累计下载 95 次" title="累计下载 95 次" />
+      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-ling_nian12.zip"><img src="https://img.shields.io/badge/%E2%AC%87_36.2_MB-2ea44f?style=flat-square" alt="下载 令 · 方遒卷" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_96-4c566a?style=flat-square" alt="累计下载 96 次" title="累计下载 96 次" />
     </td>
   </tr>
   <tr>
@@ -145,7 +145,7 @@
       </a><br />
       <b>黍</b><br />
       <sub>源远流长</sub><br />
-      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-shu_nlc1.zip"><img src="https://img.shields.io/badge/%E2%AC%87_37.5_MB-2ea44f?style=flat-square" alt="下载 黍 · 源远流长" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_94-4c566a?style=flat-square" alt="累计下载 94 次" title="累计下载 94 次" />
+      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-shu_nlc1.zip"><img src="https://img.shields.io/badge/%E2%AC%87_37.5_MB-2ea44f?style=flat-square" alt="下载 黍 · 源远流长" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_95-4c566a?style=flat-square" alt="累计下载 95 次" title="累计下载 95 次" />
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-chen2_boc6.zip">
@@ -205,7 +205,7 @@
       </a><br />
       <b>新约能天使</b><br />
       <sub>寻翼之歌</sub><br />
-      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-angel2_iter6.zip"><img src="https://img.shields.io/badge/%E2%AC%87_31.2_MB-2ea44f?style=flat-square" alt="下载 新约能天使 · 寻翼之歌" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_90-4c566a?style=flat-square" alt="累计下载 90 次" title="累计下载 90 次" />
+      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-angel2_iter6.zip"><img src="https://img.shields.io/badge/%E2%AC%87_31.2_MB-2ea44f?style=flat-square" alt="下载 新约能天使 · 寻翼之歌" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_91-4c566a?style=flat-square" alt="累计下载 91 次" title="累计下载 91 次" />
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-kroos_sale14.zip">
@@ -221,7 +221,7 @@
       </a><br />
       <b>薇薇安娜</b><br />
       <sub>还愿礼 Ex-voto</sub><br />
-      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-vvana_epoque59.zip"><img src="https://img.shields.io/badge/%E2%AC%87_37.2_MB-2ea44f?style=flat-square" alt="下载 薇薇安娜 · 还愿礼 Ex-voto" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_162-4c566a?style=flat-square" alt="累计下载 162 次" title="累计下载 162 次" />
+      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-vvana_epoque59.zip"><img src="https://img.shields.io/badge/%E2%AC%87_37.2_MB-2ea44f?style=flat-square" alt="下载 薇薇安娜 · 还愿礼 Ex-voto" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_163-4c566a?style=flat-square" alt="累计下载 163 次" title="累计下载 163 次" />
     </td>
   </tr>
   <tr>
@@ -255,7 +255,7 @@
       </a><br />
       <b>迷迭香</b><br />
       <sub>轻盈一梦</sub><br />
-      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-rosmon_sale16.zip"><img src="https://img.shields.io/badge/%E2%AC%87_41.6_MB-2ea44f?style=flat-square" alt="下载 迷迭香 · 轻盈一梦" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_153-4c566a?style=flat-square" alt="累计下载 153 次" title="累计下载 153 次" />
+      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-rosmon_sale16.zip"><img src="https://img.shields.io/badge/%E2%AC%87_41.6_MB-2ea44f?style=flat-square" alt="下载 迷迭香 · 轻盈一梦" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_154-4c566a?style=flat-square" alt="累计下载 154 次" title="累计下载 154 次" />
     </td>
   </tr>
   <tr>
@@ -273,7 +273,7 @@
       </a><br />
       <b>维什戴尔</b><br />
       <sub>超新星</sub><br />
-      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-wisdel_sale14.zip"><img src="https://img.shields.io/badge/%E2%AC%87_33.5_MB-2ea44f?style=flat-square" alt="下载 维什戴尔 · 超新星" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_140-4c566a?style=flat-square" alt="累计下载 140 次" title="累计下载 140 次" />
+      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-wisdel_sale14.zip"><img src="https://img.shields.io/badge/%E2%AC%87_33.5_MB-2ea44f?style=flat-square" alt="下载 维什戴尔 · 超新星" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_143-4c566a?style=flat-square" alt="累计下载 143 次" title="累计下载 143 次" />
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-sbell2_as8.zip">
@@ -289,7 +289,7 @@
       </a><br />
       <b>维娜·维多利亚</b><br />
       <sub>光耀之途</sub><br />
-      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-siege2_epoque50.zip"><img src="https://img.shields.io/badge/%E2%AC%87_32.7_MB-2ea44f?style=flat-square" alt="下载 维娜·维多利亚 · 光耀之途" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_138-4c566a?style=flat-square" alt="累计下载 138 次" title="累计下载 138 次" />
+      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-siege2_epoque50.zip"><img src="https://img.shields.io/badge/%E2%AC%87_32.7_MB-2ea44f?style=flat-square" alt="下载 维娜·维多利亚 · 光耀之途" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_139-4c566a?style=flat-square" alt="累计下载 139 次" title="累计下载 139 次" />
     </td>
   </tr>
   <tr>
@@ -323,7 +323,7 @@
       </a><br />
       <b>阿米娅</b><br />
       <sub>于万千宇宙之中</sub><br />
-      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-amiya2_sale16.zip"><img src="https://img.shields.io/badge/%E2%AC%87_32.4_MB-2ea44f?style=flat-square" alt="下载 阿米娅 · 于万千宇宙之中" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_170-4c566a?style=flat-square" alt="累计下载 170 次" title="累计下载 170 次" />
+      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-amiya2_sale16.zip"><img src="https://img.shields.io/badge/%E2%AC%87_32.4_MB-2ea44f?style=flat-square" alt="下载 阿米娅 · 于万千宇宙之中" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_171-4c566a?style=flat-square" alt="累计下载 171 次" title="累计下载 171 次" />
     </td>
   </tr>
   <tr>
@@ -333,7 +333,7 @@
       </a><br />
       <b>阿米娅</b><br />
       <sub>寰宇独奏</sub><br />
-      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-amiya3_sale13.zip"><img src="https://img.shields.io/badge/%E2%AC%87_28.1_MB-2ea44f?style=flat-square" alt="下载 阿米娅 · 寰宇独奏" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_174-4c566a?style=flat-square" alt="累计下载 174 次" title="累计下载 174 次" />
+      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-amiya3_sale13.zip"><img src="https://img.shields.io/badge/%E2%AC%87_28.1_MB-2ea44f?style=flat-square" alt="下载 阿米娅 · 寰宇独奏" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_175-4c566a?style=flat-square" alt="累计下载 175 次" title="累计下载 175 次" />
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-angel2_e2.zip">
@@ -349,7 +349,7 @@
       </a><br />
       <b>凯尔希·思衡托</b><br />
       <sub>精二动态</sub><br />
-      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-kalts2_e2.zip"><img src="https://img.shields.io/badge/%E2%AC%87_33.6_MB-2ea44f?style=flat-square" alt="下载 凯尔希·思衡托 · 精二动态" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_160-4c566a?style=flat-square" alt="累计下载 160 次" title="累计下载 160 次" />
+      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-kalts2_e2.zip"><img src="https://img.shields.io/badge/%E2%AC%87_33.6_MB-2ea44f?style=flat-square" alt="下载 凯尔希·思衡托 · 精二动态" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_161-4c566a?style=flat-square" alt="累计下载 161 次" title="累计下载 161 次" />
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-kalts_sale14.zip">
@@ -375,7 +375,7 @@
       </a><br />
       <b>浊心斯卡蒂</b><br />
       <sub>精二动态</sub><br />
-      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-skadi2_e2.zip"><img src="https://img.shields.io/badge/%E2%AC%87_35.9_MB-2ea44f?style=flat-square" alt="下载 浊心斯卡蒂 · 精二动态" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_167-4c566a?style=flat-square" alt="累计下载 167 次" title="累计下载 167 次" />
+      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-skadi2_e2.zip"><img src="https://img.shields.io/badge/%E2%AC%87_35.9_MB-2ea44f?style=flat-square" alt="下载 浊心斯卡蒂 · 精二动态" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_168-4c566a?style=flat-square" alt="累计下载 168 次" title="累计下载 168 次" />
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-cello_e2.zip">
@@ -391,7 +391,7 @@
       </a><br />
       <b>魔王</b><br />
       <sub>追悼</sub><br />
-      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-cetsyr_epoque50.zip"><img src="https://img.shields.io/badge/%E2%AC%87_33.9_MB-2ea44f?style=flat-square" alt="下载 魔王 · 追悼" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_165-4c566a?style=flat-square" alt="累计下载 165 次" title="累计下载 165 次" />
+      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-cetsyr_epoque50.zip"><img src="https://img.shields.io/badge/%E2%AC%87_33.9_MB-2ea44f?style=flat-square" alt="下载 魔王 · 追悼" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_166-4c566a?style=flat-square" alt="累计下载 166 次" title="累计下载 166 次" />
     </td>
   </tr>
   <tr>
@@ -401,7 +401,7 @@
       </a><br />
       <b>澄闪</b><br />
       <sub>夏卉 FA394</sub><br />
-      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-gdglow_summer12.zip"><img src="https://img.shields.io/badge/%E2%AC%87_30.3_MB-2ea44f?style=flat-square" alt="下载 澄闪 · 夏卉 FA394" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_169-4c566a?style=flat-square" alt="累计下载 169 次" title="累计下载 169 次" />
+      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-gdglow_summer12.zip"><img src="https://img.shields.io/badge/%E2%AC%87_30.3_MB-2ea44f?style=flat-square" alt="下载 澄闪 · 夏卉 FA394" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_170-4c566a?style=flat-square" alt="累计下载 170 次" title="累计下载 170 次" />
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.2/arknights-aglna2_e2.zip">
