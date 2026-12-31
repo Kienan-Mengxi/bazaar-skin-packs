@@ -15,7 +15,7 @@
   </a>
   <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%9A%AE%E8%82%A4-41_%E5%A5%97-e85d9e?style=flat-square" alt="收录皮肤 41 套" />
   <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases">
-    <img src="https://img.shields.io/badge/%E7%B4%AF%E8%AE%A1%E4%B8%8B%E8%BD%BD-6%2C121_%E6%AC%A1-2ea44f?style=flat-square" alt="累计下载 6,121 次" />
+    <img src="https://img.shields.io/badge/%E7%B4%AF%E8%AE%A1%E4%B8%8B%E8%BD%BD-6%2C122_%E6%AC%A1-2ea44f?style=flat-square" alt="累计下载 6,122 次" />
   </a>
   <img src="https://img.shields.io/badge/Spine-4.2_%E5%85%A8%E5%8A%A8%E6%80%81-f0883e?style=flat-square" alt="Spine 4.2 全动态" />
   <a href="#feedback">
@@ -74,7 +74,7 @@
       </a><br />
       <b>🆕 阿米娅</b><br />
       <sub>溶溶月</sub><br />
-      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.3/arknights-amiya_sale21.zip"><img src="https://img.shields.io/badge/%E2%AC%87_24.2_MB-2ea44f?style=flat-square" alt="下载 阿米娅 · 溶溶月" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_91-4c566a?style=flat-square" alt="累计下载 91 次" title="累计下载 91 次" />
+      <a href="https://github.com/Kienan-Mengxi/bazaar-skin-packs/releases/download/skins-v3.3/arknights-amiya_sale21.zip"><img src="https://img.shields.io/badge/%E2%AC%87_24.2_MB-2ea44f?style=flat-square" alt="下载 阿米娅 · 溶溶月" /></a> <img src="https://img.shields.io/badge/%F0%9F%93%A5_92-4c566a?style=flat-square" alt="累计下载 92 次" title="累计下载 92 次" />
     </td>
     <td width="25%"></td>
     <td width="25%"></td>
